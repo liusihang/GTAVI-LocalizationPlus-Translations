@@ -328,26 +328,28 @@
 {"cue_id":"music_1e40d7d1_c0035","source_rev":1,"text":"放狠話，該幹什麼就他媽幹什麼","status":"approved"}
 {"cue_id":"music_1e40d7d1_c0036","source_rev":1,"text":"你們這些髒婊子","status":"approved"}
 {"cue_id":"music_1e40d7d1_c0037","source_rev":1,"text":"Dimez，你們這羣慫逼婊子","status":"approved"}
-{"cue_id":"music_1e94069e_c0001","source_rev":1,"text":"我打賭你不知道發生了什麼","status":"approved"}
-{"cue_id":"music_1e94069e_c0002","source_rev":1,"text":"她不像我那樣愛你","status":"approved"}
-{"cue_id":"music_1e94069e_c0003","source_rev":1,"text":"我打賭你不知道發生了什麼","status":"approved"}
-{"cue_id":"music_1e94069e_c0004","source_rev":1,"text":"她不像我那樣愛你","status":"approved"}
-{"cue_id":"music_1e94069e_c0005","source_rev":1,"text":"怎麼了？怎麼了？","status":"approved"}
-{"cue_id":"music_1e94069e_c0006","source_rev":1,"text":"她不像我這樣愛你","status":"approved"}
-{"cue_id":"music_1e94069e_c0007","source_rev":1,"text":"婊子，你不知道發生了什麼","status":"approved"}
-{"cue_id":"music_1e94069e_c0008","source_rev":1,"text":"她不像我這樣愛你","status":"approved"}
-{"cue_id":"music_1e94069e_c0009","source_rev":1,"text":"你肯定不知道發生了什麼，發生了什麼","status":"approved"}
-{"cue_id":"music_1e94069e_c0010","source_rev":1,"text":"她不像我那樣愛你","status":"approved"}
-{"cue_id":"music_1e94069e_c0011","source_rev":1,"text":"你肯定不知道發生了什麼，發生了什麼","status":"approved"}
-{"cue_id":"music_1e94069e_c0012","source_rev":1,"text":"她不像我那樣愛你","status":"approved"}
-{"cue_id":"music_1e94069e_c0013","source_rev":1,"text":"你肯定不知道發生了什麼","status":"approved"}
-{"cue_id":"music_1e94069e_c0014","source_rev":1,"text":"她不像我這樣愛你","status":"approved"}
-{"cue_id":"music_1e94069e_c0015","source_rev":1,"text":"你肯定不知道發生了什麼","status":"approved"}
-{"cue_id":"music_1e94069e_c0016","source_rev":1,"text":"她不像我這樣愛你","status":"approved"}
-{"cue_id":"music_1e94069e_c0017","source_rev":1,"text":"你肯定不知道發生了什麼","status":"approved"}
-{"cue_id":"music_1e94069e_c0018","source_rev":1,"text":"她不像我這樣愛你","status":"approved"}
-{"cue_id":"music_1e94069e_c0019","source_rev":1,"text":"你肯定不知道發生了什麼","status":"approved"}
-{"cue_id":"music_1e94069e_c0020","source_rev":1,"text":"她不喜歡那個傢伙","status":"approved"}
+{"cue_id":"music_1e94069e_c0001","source_rev":2,"text":"我賭你不知道發生了什麼","status":"approved"}
+{"cue_id":"music_1e94069e_c0002","source_rev":2,"text":"她不像我這樣瞭解你","status":"approved"}
+{"cue_id":"music_1e94069e_c0003","source_rev":2,"text":"我賭你不知道發生了什麼","status":"approved"}
+{"cue_id":"music_1e94069e_c0004","source_rev":2,"text":"她不像我這樣瞭解你","status":"approved"}
+{"cue_id":"music_1e94069e_c0005","source_rev":2,"text":"我賭你不知道發生了什麼","status":"approved"}
+{"cue_id":"music_1e94069e_c0006","source_rev":2,"text":"她不像我這樣瞭解你","status":"approved"}
+{"cue_id":"music_1e94069e_c0007","source_rev":2,"text":"我賭你不知道發生了什麼","status":"approved"}
+{"cue_id":"music_1e94069e_c0008","source_rev":2,"text":"她不像我這樣瞭解你","status":"approved"}
+{"cue_id":"music_1e94069e_c0021","source_rev":1,"text":"我賭你不知道……","status":"approved"}
+{"cue_id":"music_1e94069e_c0022","source_rev":1,"text":"我賭你不知道什麼","status":"approved"}
+{"cue_id":"music_1e94069e_c0009","source_rev":2,"text":"我賭你不知道發生了什麼","status":"approved"}
+{"cue_id":"music_1e94069e_c0010","source_rev":2,"text":"她不像我這樣瞭解你","status":"approved"}
+{"cue_id":"music_1e94069e_c0011","source_rev":2,"text":"我賭你不知道發生了什麼","status":"approved"}
+{"cue_id":"music_1e94069e_c0012","source_rev":2,"text":"她不像我這樣瞭解你","status":"approved"}
+{"cue_id":"music_1e94069e_c0013","source_rev":2,"text":"我賭你不知道發生了什麼","status":"approved"}
+{"cue_id":"music_1e94069e_c0014","source_rev":2,"text":"她不像我這樣瞭解你","status":"approved"}
+{"cue_id":"music_1e94069e_c0015","source_rev":2,"text":"我賭你不知道發生了什麼","status":"approved"}
+{"cue_id":"music_1e94069e_c0016","source_rev":2,"text":"她不像我這樣瞭解你","status":"approved"}
+{"cue_id":"music_1e94069e_c0017","source_rev":2,"text":"我賭你不知道發生了什麼","status":"approved"}
+{"cue_id":"music_1e94069e_c0018","source_rev":2,"text":"她不像我這樣瞭解你","status":"approved"}
+{"cue_id":"music_1e94069e_c0019","source_rev":2,"text":"我賭你不知道發生了什麼","status":"approved"}
+{"cue_id":"music_1e94069e_c0020","source_rev":2,"text":"她不像我這樣瞭解你","status":"approved"}
 {"cue_id":"music_21241bc8_c0001","source_rev":1,"text":"你的嘴脣顫動着","status":"approved"}
 {"cue_id":"music_21241bc8_c0002","source_rev":1,"text":"話語從口中流出","status":"approved"}
 {"cue_id":"music_21241bc8_c0003","source_rev":1,"text":"它們如此輕柔而甜美","status":"approved"}
@@ -771,21 +773,33 @@
 {"cue_id":"music_32e0742b_c0115","source_rev":1,"text":"窮光蛋","status":"approved"}
 {"cue_id":"music_32e0742b_c0116","source_rev":1,"text":"這些窮鬼真寒酸，呸","status":"approved"}
 {"cue_id":"music_32e0742b_c0117","source_rev":1,"text":"大姐大拉托 大姐大拉托 大姐大拉托","status":"approved"}
-{"cue_id":"music_3bc56d17_c0001","source_rev":1,"text":"她像骨肉皮般放蕩 兩個普奇包就換她春宵","status":"approved"}
+{"cue_id":"music_3bc56d17_c0016","source_rev":1,"text":"操，一次全拿走","status":"approved"}
+{"cue_id":"music_3bc56d17_c0017","source_rev":1,"text":"嗯——（808低音）","status":"approved"}
+{"cue_id":"music_3bc56d17_c0018","source_rev":1,"text":"呼，嗯","status":"approved"}
+{"cue_id":"music_3bc56d17_c0019","source_rev":1,"text":"富得嚇人又精明，渾身冰鑽，像我們 Gucci 那幫人","status":"approved"}
+{"cue_id":"music_3bc56d17_c0020","source_rev":1,"text":"我把街區變成槍手城，就像 Lil Tucci 他們那樣","status":"approved"}
+{"cue_id":"music_3bc56d17_c0021","source_rev":1,"text":"我的小兄弟盯上你的雙門車，就爲了一套 Rucci 輪圈","status":"approved"}
+{"cue_id":"music_3bc56d17_c0001","source_rev":1,"text":"她跟骨肉皮一樣亂搞，兩個普奇包就換她陪睡","status":"approved"}
 {"cue_id":"music_3bc56d17_c0002","source_rev":1,"text":"一直在攢錢，之前都收着，不過現在又有動作了","status":"approved"}
 {"cue_id":"music_3bc56d17_c0003","source_rev":1,"text":"得戒掉那毒品，我一杯杯地倒，直到溢出來","status":"approved"}
+{"cue_id":"music_3bc56d17_c0022","source_rev":1,"text":"23 歲，開上新的勞斯萊斯幻影，叫車商來，那輛車已經有主了","status":"approved"}
 {"cue_id":"music_3bc56d17_c0004","source_rev":1,"text":"手腕上的鑽石閃得像一片海岸","status":"approved"}
 {"cue_id":"music_3bc56d17_c0005","source_rev":1,"text":"別把我名字和叛徒放一起 我生意照常轉","status":"approved"}
 {"cue_id":"music_3bc56d17_c0006","source_rev":1,"text":"沒法幫所有人 剛說\"不\"他們就朝你潑髒水","status":"approved"}
+{"cue_id":"music_3bc56d17_c0023","source_rev":1,"text":"63 英寸，像輛加長禮車，我往上面砸了些貨","status":"approved"}
 {"cue_id":"music_3bc56d17_c0007","source_rev":1,"text":"拉伸十二小時 下一個告密者會說我帶着大麻","status":"approved"}
+{"cue_id":"music_3bc56d17_c0024","source_rev":1,"text":"繼續鬼混，賣貨到五十歲，婊子，我愛這種生活（我愛這種生活）","status":"approved"}
+{"cue_id":"music_3bc56d17_c0025","source_rev":1,"text":"我討厭軟蛋，不喜歡說唱歌手，我愛爛泥和冰鑽（我愛爛泥和冰鑽）","status":"approved"}
 {"cue_id":"music_3bc56d17_c0008","source_rev":1,"text":"史蒂夫在商店殺了人 他們判我表弟無期","status":"approved"}
 {"cue_id":"music_3bc56d17_c0009","source_rev":1,"text":"去墨西哥找貨源 我卻泡了兩次夜店","status":"approved"}
-{"cue_id":"music_3bc56d17_c0010","source_rev":1,"text":"混混們看我白手起家 都想搭順風車","status":"approved"}
+{"cue_id":"music_3bc56d17_c0010","source_rev":1,"text":"黑鬼們看我白手起家，都想搭順風車","status":"approved"}
+{"cue_id":"music_3bc56d17_c0026","source_rev":1,"text":"叔叔說，寧可死於艾滋，也不碰芬太尼","status":"approved"}
+{"cue_id":"music_3bc56d17_c0027","source_rev":1,"text":"二十來個槍手，十把衝鋒槍就擺在舞臺邊","status":"approved"}
 {"cue_id":"music_3bc56d17_c0011","source_rev":1,"text":"直視他眼睛就知道 慫貨躲起來就會變節","status":"approved"}
-{"cue_id":"music_3bc56d17_c0012","source_rev":1,"text":"這些混混的問題 和那些婊子沒兩樣","status":"approved"}
+{"cue_id":"music_3bc56d17_c0012","source_rev":1,"text":"這些黑鬼的問題，和那些婊子沒什麼兩樣","status":"approved"}
 {"cue_id":"music_3bc56d17_c0013","source_rev":1,"text":"看着硬漢破了戒 老鼠就變成走狗","status":"approved"}
-{"cue_id":"music_3bc56d17_c0014","source_rev":1,"text":"衣服上就花了四萬。","status":"approved"}
-{"cue_id":"music_3bc56d17_c0015","source_rev":1,"text":"去他的說唱，混不成，兄弟，我們就回街頭。","status":"approved"}
+{"cue_id":"music_3bc56d17_c0014","source_rev":2,"text":"三十掛在柱上，四萬砸在衣服上","status":"approved"}
+{"cue_id":"music_3bc56d17_c0015","source_rev":2,"text":"這破說唱去他媽的，混不成，黑鬼，我們就回街頭（回街頭，黑鬼）","status":"approved"}
 {"cue_id":"music_3f0fdc0a_c0001","source_rev":1,"text":"在我眼裏，你什麼都不是，你那厚嘴脣","status":"approved"}
 {"cue_id":"music_3f0fdc0a_c0002","source_rev":1,"text":"紅紅的。","status":"approved"}
 {"cue_id":"music_3f0fdc0a_c0003","source_rev":1,"text":"在我眼裏，你什麼都不是，你那厚嘴脣","status":"approved"}
@@ -1383,31 +1397,44 @@
 {"cue_id":"music_934d623b_c0030","source_rev":1,"text":"這幫人一個個都有老大派頭","status":"approved"}
 {"cue_id":"music_934d623b_c0031","source_rev":1,"text":"對，我就愛有老大派頭的辣妹","status":"approved"}
 {"cue_id":"music_934d623b_c0032","source_rev":1,"text":"不過，媽的，走起！","status":"approved"}
+{"cue_id":"music_93e75999_c0026","source_rev":1,"text":"陰影在我眼前越拉越長","status":"approved"}
+{"cue_id":"music_93e75999_c0027","source_rev":1,"text":"在書頁上緩緩移動","status":"approved"}
 {"cue_id":"music_93e75999_c0001","source_rev":1,"text":"白晝驟然化作黑夜","status":"approved"}
 {"cue_id":"music_93e75999_c0002","source_rev":1,"text":"遠離城市喧囂","status":"approved"}
 {"cue_id":"music_93e75999_c0003","source_rev":1,"text":"但請別猶豫","status":"approved"}
-{"cue_id":"music_93e75999_c0004","source_rev":1,"text":"想告訴你我每天都愛你的模樣","status":"approved"}
-{"cue_id":"music_93e75999_c0005","source_rev":1,"text":"多想日夜與你相伴","status":"approved"}
-{"cue_id":"music_93e75999_c0006","source_rev":1,"text":"我愛你的模樣","status":"approved"}
+{"cue_id":"music_93e75999_c0028","source_rev":1,"text":"因爲你的愛不會等待，哦不，不","status":"approved"}
+{"cue_id":"music_93e75999_c0029","source_rev":1,"text":"哦寶貝，我每天都愛着你的樣子","status":"approved"}
+{"cue_id":"music_93e75999_c0004","source_rev":2,"text":"想告訴你我每天都愛你的模樣","status":"approved"}
+{"cue_id":"music_93e75999_c0005","source_rev":2,"text":"多想日夜與你相伴","status":"approved"}
+{"cue_id":"music_93e75999_c0030","source_rev":1,"text":"我愛你的模樣","status":"approved"}
 {"cue_id":"music_93e75999_c0007","source_rev":1,"text":"若我明日離去","status":"approved"}
 {"cue_id":"music_93e75999_c0008","source_rev":1,"text":"你可會記得我","status":"approved"}
-{"cue_id":"music_93e75999_c0009","source_rev":1,"text":"有太多地方等着我去看","status":"approved"}
+{"cue_id":"music_93e75999_c0031","source_rev":1,"text":"因爲我現在必須繼續前行","status":"approved"}
+{"cue_id":"music_93e75999_c0009","source_rev":2,"text":"有太多地方等着我去看","status":"approved"}
 {"cue_id":"music_93e75999_c0010","source_rev":1,"text":"但若爲你停留","status":"approved"}
 {"cue_id":"music_93e75999_c0011","source_rev":1,"text":"一切將不再相同","status":"approved"}
 {"cue_id":"music_93e75999_c0012","source_rev":1,"text":"因我如飛鳥般自由","status":"approved"}
 {"cue_id":"music_93e75999_c0013","source_rev":1,"text":"這鳥兒永不改變","status":"approved"}
 {"cue_id":"music_93e75999_c0014","source_rev":1,"text":"這鳥兒永不改變","status":"approved"}
+{"cue_id":"music_93e75999_c0032","source_rev":1,"text":"陰影在我眼前越拉越長","status":"approved"}
 {"cue_id":"music_93e75999_c0015","source_rev":1,"text":"藉着幾隻螢火蟲的幫助","status":"approved"}
 {"cue_id":"music_93e75999_c0016","source_rev":1,"text":"好奇它們爲何能閃耀","status":"approved"}
 {"cue_id":"music_93e75999_c0017","source_rev":1,"text":"松林下可見點點熒光","status":"approved"}
 {"cue_id":"music_93e75999_c0018","source_rev":1,"text":"但請別猶豫","status":"approved"}
 {"cue_id":"music_93e75999_c0019","source_rev":1,"text":"因爲你的愛不等人","status":"approved"}
-{"cue_id":"music_93e75999_c0020","source_rev":1,"text":"寶貝我愛你的模樣（每一天）","status":"approved"}
-{"cue_id":"music_93e75999_c0021","source_rev":1,"text":"多想告訴你 我愛你的模樣（日日夜夜）","status":"approved"}
-{"cue_id":"music_93e75999_c0022","source_rev":1,"text":"寶貝我愛你的模樣（每一天）","status":"approved"}
-{"cue_id":"music_93e75999_c0023","source_rev":1,"text":"寶貝，我喜歡你的模樣。","status":"approved"}
-{"cue_id":"music_93e75999_c0024","source_rev":1,"text":"寶貝我愛你的模樣","status":"approved"}
-{"cue_id":"music_93e75999_c0025","source_rev":1,"text":"寶貝我愛你的模樣（每一天）","status":"approved"}
+{"cue_id":"music_93e75999_c0020","source_rev":1,"text":"哦寶貝，我每天都愛着你的樣子","status":"approved"}
+{"cue_id":"music_93e75999_c0021","source_rev":1,"text":"哦，想告訴你，我日夜都愛着你的樣子","status":"approved"}
+{"cue_id":"music_93e75999_c0022","source_rev":1,"text":"哦寶貝，我每天都愛着你的樣子","status":"approved"}
+{"cue_id":"music_93e75999_c0033","source_rev":1,"text":"日復一日","status":"approved"}
+{"cue_id":"music_93e75999_c0023","source_rev":2,"text":"哦，想告訴你，我日夜都愛着你的樣子，日日夜夜","status":"approved"}
+{"cue_id":"music_93e75999_c0034","source_rev":1,"text":"我愛你的模樣","status":"approved"}
+{"cue_id":"music_93e75999_c0024","source_rev":2,"text":"哦寶貝，我愛你的樣子，因爲如今我像鳥兒一樣自由","status":"approved"}
+{"cue_id":"music_93e75999_c0035","source_rev":1,"text":"讓我走近你的世界，想告訴你我愛你，如今像鳥兒一樣自由","status":"approved"}
+{"cue_id":"music_93e75999_c0036","source_rev":1,"text":"寶貝我愛你的模樣（每一天）","status":"approved"}
+{"cue_id":"music_93e75999_c0037","source_rev":1,"text":"哦寶貝，我每天都愛着你的樣子","status":"approved"}
+{"cue_id":"music_93e75999_c0038","source_rev":1,"text":"哦，想告訴你，我日夜都愛着你的樣子","status":"approved"}
+{"cue_id":"music_93e75999_c0039","source_rev":1,"text":"哦寶貝，我每天都愛着你的樣子，每一天","status":"approved"}
+{"cue_id":"music_93e75999_c0025","source_rev":2,"text":"哦，想告訴你，我日夜都愛着你的樣子，日日夜夜，哦哦","status":"approved"}
 {"cue_id":"music_9d33fa78_c0001","source_rev":1,"text":"前往D縣","status":"approved"}
 {"cue_id":"music_9d33fa78_c0002","source_rev":1,"text":"前往，前往，前往那個縣","status":"approved"}
 {"cue_id":"music_9d33fa78_c0003","source_rev":1,"text":"戴德縣！DJ Khaled！","status":"approved"}
@@ -2114,37 +2141,55 @@
 {"cue_id":"music_d4309c9b_c0032","source_rev":1,"text":"你那滿嘴空話，我也沒時間聽","status":"approved"}
 {"cue_id":"music_d4309c9b_c0033","source_rev":1,"text":"你最好對我好一點","status":"approved"}
 {"cue_id":"music_d4309c9b_c0034","source_rev":1,"text":"最好……","status":"approved"}
-{"cue_id":"music_d58c0341_c0001","source_rev":1,"text":"你是我心中的第一位","status":"approved"}
-{"cue_id":"music_d58c0341_c0002","source_rev":1,"text":"嘿 還有一點","status":"approved"}
-{"cue_id":"music_d58c0341_c0003","source_rev":1,"text":"我仍樂在其中 (歎爲觀止)","status":"approved"}
+{"cue_id":"music_d58c0341_c0032","source_rev":1,"text":"讓我神魂顛倒","status":"approved"}
+{"cue_id":"music_d58c0341_c0033","source_rev":1,"text":"讓我神魂顛倒（嗯）","status":"approved"}
+{"cue_id":"music_d58c0341_c0034","source_rev":1,"text":"讓我神魂顛倒（讓我神魂顛倒）","status":"approved"}
+{"cue_id":"music_d58c0341_c0035","source_rev":1,"text":"讓我神魂顛倒（你讓我神魂顛倒）","status":"approved"}
+{"cue_id":"music_d58c0341_c0001","source_rev":2,"text":"直說吧，發自內心，你是我的第一位","status":"approved"}
+{"cue_id":"music_d58c0341_c0002","source_rev":1,"text":"嘿，還有這部分","status":"approved"}
+{"cue_id":"music_d58c0341_c0003","source_rev":1,"text":"我依然玩得開心（讓我神魂顛倒）","status":"approved"}
 {"cue_id":"music_d58c0341_c0004","source_rev":1,"text":"就像你是托起我雙腳的雲朵","status":"approved"}
 {"cue_id":"music_d58c0341_c0005","source_rev":1,"text":"你是我呼吸的理由","status":"approved"}
-{"cue_id":"music_d58c0341_c0006","source_rev":1,"text":"因爲你 讓我歎爲觀止 (讓我歎爲觀止)","status":"approved"}
-{"cue_id":"music_d58c0341_c0007","source_rev":1,"text":"讓我歎爲觀止","status":"approved"}
-{"cue_id":"music_d58c0341_c0008","source_rev":1,"text":"帶走我 帶走我 你已經俘獲了我","status":"approved"}
-{"cue_id":"music_d58c0341_c0009","source_rev":1,"text":"我只想咬你一口 賤人 再當你的小賤貨","status":"approved"}
-{"cue_id":"music_d58c0341_c0010","source_rev":1,"text":"親吻你的臉龐 稍微太用力了一些","status":"approved"}
-{"cue_id":"music_d58c0341_c0011","source_rev":1,"text":"我能愛你 我無意傷害你","status":"approved"}
-{"cue_id":"music_d58c0341_c0012","source_rev":1,"text":"讓我歎爲觀止 (我想讓你)","status":"approved"}
-{"cue_id":"music_d58c0341_c0013","source_rev":1,"text":"讓我歎爲觀止 (讓我歎爲觀止 讓我歎爲觀止)","status":"approved"}
+{"cue_id":"music_d58c0341_c0006","source_rev":1,"text":"因爲你讓我神魂顛倒（讓我神魂顛倒）","status":"approved"}
+{"cue_id":"music_d58c0341_c0007","source_rev":1,"text":"讓我神魂顛倒（嗯哼）","status":"approved"}
+{"cue_id":"music_d58c0341_c0036","source_rev":1,"text":"快點，快點，來吧","status":"approved"}
+{"cue_id":"music_d58c0341_c0008","source_rev":1,"text":"帶走我，帶走我，你俘獲了我","status":"approved"}
+{"cue_id":"music_d58c0341_c0037","source_rev":1,"text":"天旋地轉，天旋地轉，就像“他去哪兒了？”","status":"approved"}
+{"cue_id":"music_d58c0341_c0009","source_rev":1,"text":"我只想咬你一口，賤人，再當你的小賤貨","status":"approved"}
+{"cue_id":"music_d58c0341_c0038","source_rev":1,"text":"我會緊緊抱住你，姑娘，然後像狗一樣嗅你，寶貝，噢","status":"approved"}
+{"cue_id":"music_d58c0341_c0010","source_rev":1,"text":"親吻你的臉龐，稍微太用力了一些","status":"approved"}
+{"cue_id":"music_d58c0341_c0039","source_rev":1,"text":"你爲什麼不乾脆說清楚，你究竟想要什麼？","status":"approved"}
+{"cue_id":"music_d58c0341_c0011","source_rev":1,"text":"我能愛你，我無意傷害你","status":"approved"}
+{"cue_id":"music_d58c0341_c0040","source_rev":1,"text":"把我變成你的雲朵，因爲你","status":"approved"}
+{"cue_id":"music_d58c0341_c0012","source_rev":1,"text":"讓我神魂顛倒（我想讓你）","status":"approved"}
+{"cue_id":"music_d58c0341_c0013","source_rev":1,"text":"讓我神魂顛倒（讓我神魂顛倒，讓我神魂顛倒）","status":"approved"}
 {"cue_id":"music_d58c0341_c0014","source_rev":1,"text":"就讓我爲你展示吧","status":"approved"}
+{"cue_id":"music_d58c0341_c0041","source_rev":1,"text":"讓我，讓我神魂顛倒","status":"approved"}
+{"cue_id":"music_d58c0341_c0042","source_rev":1,"text":"讓我神魂顛倒（讓你讓我神魂顛倒，寶貝）","status":"approved"}
+{"cue_id":"music_d58c0341_c0043","source_rev":1,"text":"讓我神魂顛倒","status":"approved"}
 {"cue_id":"music_d58c0341_c0015","source_rev":1,"text":"你想要一個拉丁裔帥哥","status":"approved"}
 {"cue_id":"music_d58c0341_c0016","source_rev":1,"text":"而我想感受你的身體","status":"approved"}
+{"cue_id":"music_d58c0341_c0044","source_rev":1,"text":"我可有十足的芥末勁兒","status":"approved"}
+{"cue_id":"music_d58c0341_c0045","source_rev":1,"text":"我會把你折成摺紙","status":"approved"}
+{"cue_id":"music_d58c0341_c0046","source_rev":1,"text":"要知道我終於要來了","status":"approved"}
 {"cue_id":"music_d58c0341_c0017","source_rev":1,"text":"但我不能說你想要我","status":"approved"}
 {"cue_id":"music_d58c0341_c0018","source_rev":1,"text":"我知道我無法看着你纏在我身上","status":"approved"}
-{"cue_id":"music_d58c0341_c0019","source_rev":1,"text":"所以 寶貝 我們離開這派對吧","status":"approved"}
+{"cue_id":"music_d58c0341_c0019","source_rev":1,"text":"所以，寶貝，我們離開這派對吧","status":"approved"}
 {"cue_id":"music_d58c0341_c0020","source_rev":1,"text":"再見","status":"approved"}
-{"cue_id":"music_d58c0341_c0021","source_rev":1,"text":"難以抵擋的 純粹情感","status":"approved"}
-{"cue_id":"music_d58c0341_c0022","source_rev":1,"text":"毫無保留的 赤誠奉獻","status":"approved"}
+{"cue_id":"music_d58c0341_c0021","source_rev":1,"text":"難以抵擋的，純粹情感","status":"approved"}
+{"cue_id":"music_d58c0341_c0022","source_rev":1,"text":"毫無保留的赤誠奉獻","status":"approved"}
+{"cue_id":"music_d58c0341_c0047","source_rev":1,"text":"你可愛到讓人受不了、可口的小臉","status":"approved"}
 {"cue_id":"music_d58c0341_c0023","source_rev":1,"text":"每天都讓我沉淪","status":"approved"}
-{"cue_id":"music_d58c0341_c0024","source_rev":1,"text":"因爲你讓我歎爲觀止 (你讓我歎爲觀止)","status":"approved"}
-{"cue_id":"music_d58c0341_c0025","source_rev":1,"text":"你說話的模樣","status":"approved"}
-{"cue_id":"music_d58c0341_c0026","source_rev":1,"text":"寶貝 你實在是太酷了","status":"approved"}
+{"cue_id":"music_d58c0341_c0024","source_rev":1,"text":"因爲你讓我神魂顛倒（你讓我神魂顛倒）","status":"approved"}
+{"cue_id":"music_d58c0341_c0025","source_rev":1,"text":"還有你說話的樣子","status":"approved"}
+{"cue_id":"music_d58c0341_c0026","source_rev":1,"text":"寶貝，你實在太酷了","status":"approved"}
 {"cue_id":"music_d58c0341_c0027","source_rev":1,"text":"爲了你我會做任何事情","status":"approved"}
-{"cue_id":"music_d58c0341_c0028","source_rev":1,"text":"你說話的模樣","status":"approved"}
-{"cue_id":"music_d58c0341_c0029","source_rev":1,"text":"寶貝 你實在是太酷了","status":"approved"}
-{"cue_id":"music_d58c0341_c0030","source_rev":1,"text":"爲了你我會做任何事情 (爲了你我會做任何事情)","status":"approved"}
+{"cue_id":"music_d58c0341_c0048","source_rev":1,"text":"讓我神魂顛倒（讓我神魂顛倒），讓我神魂顛倒（讓我神魂顛倒）","status":"approved"}
+{"cue_id":"music_d58c0341_c0028","source_rev":1,"text":"是啊，你說話的樣子","status":"approved"}
+{"cue_id":"music_d58c0341_c0029","source_rev":1,"text":"寶貝，你實在太酷了","status":"approved"}
+{"cue_id":"music_d58c0341_c0030","source_rev":1,"text":"爲了你我會做任何事情（爲了你我會做任何事情）","status":"approved"}
 {"cue_id":"music_d58c0341_c0031","source_rev":1,"text":"就讓我爲你展示吧","status":"approved"}
+{"cue_id":"music_d58c0341_c0049","source_rev":1,"text":"讓我，讓我神魂顛倒","status":"approved"}
 {"cue_id":"music_d9c273dd_c0001","source_rev":1,"text":"我覺得有人想殺我","status":"approved"}
 {"cue_id":"music_d9c273dd_c0002","source_rev":1,"text":"任何血肉之軀都無法阻止我","status":"approved"}
 {"cue_id":"music_d9c273dd_c0003","source_rev":1,"text":"我已無法主宰自己的靈魂。","status":"approved"}
@@ -2157,54 +2202,89 @@
 {"cue_id":"music_d9c273dd_c0010","source_rev":1,"text":"魚叉伸至天空","status":"approved"}
 {"cue_id":"music_d9c273dd_c0011","source_rev":1,"text":"對準他歪斜的額頭。","status":"approved"}
 {"cue_id":"music_d9c273dd_c0012","source_rev":1,"text":"直視他的眼睛","status":"approved"}
-{"cue_id":"music_dc936c54_c0001","source_rev":1,"text":"但就我個人而言，哥們，我根本不在乎","status":"approved"}
-{"cue_id":"music_dc936c54_c0002","source_rev":1,"text":"我會一直關照我的兄弟","status":"approved"}
+{"cue_id":"music_dc936c54_c0049","source_rev":1,"text":"婊子，這些騷貨的鑽已經夠閃了","status":"approved"}
+{"cue_id":"music_dc936c54_c0050","source_rev":1,"text":"我的小弟們在巴士上掐滅菸頭","status":"approved"}
+{"cue_id":"music_dc936c54_c0001","source_rev":2,"text":"但就我個人而言，花花公子，我他媽一點都不在乎，我總會對兄弟們表達情義","status":"approved"}
 {"cue_id":"music_dc936c54_c0003","source_rev":1,"text":"衝進夜店 點燃全場","status":"approved"}
-{"cue_id":"music_dc936c54_c0004","source_rev":1,"text":"［原詞隱去］ 把那婊子指出來 保證我能搞到手","status":"approved"}
+{"cue_id":"music_dc936c54_c0051","source_rev":1,"text":"Cash Money 的信條：喝到吐爲止","status":"approved"}
+{"cue_id":"music_dc936c54_c0004","source_rev":1,"text":"婊子，把那騷貨指出來，保證我能操到","status":"approved"}
+{"cue_id":"music_dc936c54_c0052","source_rev":1,"text":"哇嘿，我滿身紋身，渾身狠勁","status":"approved"}
 {"cue_id":"music_dc936c54_c0005","source_rev":1,"text":"吊墜鑲滿鑽，勞力士錶圈鑲鑽，尾戒更是鉑金的","status":"approved"}
 {"cue_id":"music_dc936c54_c0006","source_rev":1,"text":"耳環是三角形切割的，滿口都鑲了金牙","status":"approved"}
-{"cue_id":"music_dc936c54_c0007","source_rev":1,"text":"我滿腔怒火，因爲，婊子，老子根本不在乎","status":"approved"}
+{"cue_id":"music_dc936c54_c0007","source_rev":1,"text":"我滿腔怒火，因爲，婊子，老子他媽一點都不在乎","status":"approved"}
 {"cue_id":"music_dc936c54_c0008","source_rev":1,"text":"拼命攢錢總有一天要金盆洗手","status":"approved"}
+{"cue_id":"music_dc936c54_c0053","source_rev":1,"text":"有矛盾我不廢話，誰越線誰完蛋","status":"approved"}
 {"cue_id":"music_dc936c54_c0009","source_rev":1,"text":"他媽的，直接打爆他的頭 鈔票幫百萬富豪團再加上","status":"approved"}
+{"cue_id":"music_dc936c54_c0054","source_rev":1,"text":"別碰你玩不起的東西，婊子，二十寸大輪轂和電視是標配","status":"approved"}
+{"cue_id":"music_dc936c54_c0055","source_rev":1,"text":"到兩千年，我早就從巴士裏殺出來了","status":"approved"}
+{"cue_id":"music_dc936c54_c0056","source_rev":1,"text":"十七歲的小子，經手六位數的錢","status":"approved"}
 {"cue_id":"music_dc936c54_c0010","source_rev":1,"text":"鑽石多得都能在老子身上溜冰","status":"approved"}
 {"cue_id":"music_dc936c54_c0011","source_rev":1,"text":"看到鈔票幫就知道要炫富","status":"approved"}
 {"cue_id":"music_dc936c54_c0012","source_rev":1,"text":"逮到你馬子落魄的時候，你知道我們會直接玩弄她","status":"approved"}
+{"cue_id":"music_dc936c54_c0057","source_rev":1,"text":"還沒見過哪個幫派能像我們這樣炫","status":"approved"}
+{"cue_id":"music_dc936c54_c0058","source_rev":1,"text":"還沒見過哪個姑娘能像我的這樣野","status":"approved"}
 {"cue_id":"music_dc936c54_c0013","source_rev":1,"text":"1999年輪到我們閃耀","status":"approved"}
+{"cue_id":"music_dc936c54_c0059","source_rev":1,"text":"手腕上至少五十克拉，把他們全閃瞎","status":"approved"}
+{"cue_id":"music_dc936c54_c0060","source_rev":1,"text":"狂灌伏特加直到倒下，喝到昏厥","status":"approved"}
 {"cue_id":"music_dc936c54_c0014","source_rev":1,"text":"直到有人說該續杯了","status":"approved"}
 {"cue_id":"music_dc936c54_c0015","source_rev":1,"text":"我馬子叫我套路那些賤貨","status":"approved"}
 {"cue_id":"music_dc936c54_c0016","source_rev":1,"text":"兄弟說耍手段比喂粉強","status":"approved"}
+{"cue_id":"music_dc936c54_c0061","source_rev":1,"text":"我是幫裏的怪咖，行事藏着掖着","status":"approved"}
+{"cue_id":"music_dc936c54_c0062","source_rev":1,"text":"我悄悄摸近那傢伙，直接動真格","status":"approved"}
 {"cue_id":"music_dc936c54_c0017","source_rev":1,"text":"絕不和婊子睡 只對兄弟真誠","status":"approved"}
+{"cue_id":"music_dc936c54_c0063","source_rev":1,"text":"從不爲誰掉眼淚","status":"approved"}
+{"cue_id":"music_dc936c54_c0064","source_rev":1,"text":"bling bling 每次我降臨你的城市","status":"approved"}
+{"cue_id":"music_dc936c54_c0065","source_rev":1,"text":"閃啊閃，小指戒指值五十萬","status":"approved"}
 {"cue_id":"music_dc936c54_c0018","source_rev":1,"text":"bling bling 每次買新車時","status":"approved"}
+{"cue_id":"music_dc936c54_c0066","source_rev":1,"text":"閃啊閃，橫濱輪胎配 Lorinser 輪圈，閃啊閃","status":"approved"}
 {"cue_id":"music_dc936c54_c0019","source_rev":1,"text":"bling bling 每次我降臨你的城市","status":"approved"}
+{"cue_id":"music_dc936c54_c0067","source_rev":1,"text":"閃啊閃，小指戒指值五十萬","status":"approved"}
 {"cue_id":"music_dc936c54_c0020","source_rev":1,"text":"bling bling 每次買新車時","status":"approved"}
+{"cue_id":"music_dc936c54_c0068","source_rev":1,"text":"閃啊閃，橫濱輪胎配 Lorinser 輪圈，閃啊閃","status":"approved"}
 {"cue_id":"music_dc936c54_c0021","source_rev":1,"text":"開雷克薩斯泡泡頂的狠角色","status":"approved"}
 {"cue_id":"music_dc936c54_c0022","source_rev":1,"text":"糖果色直升機配真皮機罩","status":"approved"}
-{"cue_id":"music_dc936c54_c0023","source_rev":1,"text":"玩完就甩 老子不動真情","status":"approved"}
+{"cue_id":"music_dc936c54_c0069","source_rev":1,"text":"要是隻動嘴不動真格，就把套摘了","status":"approved"}
+{"cue_id":"music_dc936c54_c0023","source_rev":2,"text":"然後把那婊子甩開，因爲我不愛她，巴拉，曼尼買了架私人飛機","status":"approved"}
 {"cue_id":"music_dc936c54_c0024","source_rev":1,"text":"然後轉手把那玩意兒賣給朱維和韋恩","status":"approved"}
 {"cue_id":"music_dc936c54_c0025","source_rev":1,"text":"他們裝了30寸勞倫輪轂","status":"approved"}
-{"cue_id":"music_dc936c54_c0026","source_rev":1,"text":"我知道你們這些傢伙就是不明白","status":"approved"}
+{"cue_id":"music_dc936c54_c0026","source_rev":1,"text":"我知道你們這幫黑鬼就是不明白","status":"approved"}
+{"cue_id":"music_dc936c54_c0070","source_rev":1,"text":"我是 99 年的車手，是上城第三區木蘭街的 T.C. 車手","status":"approved"}
+{"cue_id":"music_dc936c54_c0071","source_rev":1,"text":"那個沒見識的傻逼總在顯擺，活脫脫一個闊佬黑鬼","status":"approved"}
 {"cue_id":"music_dc936c54_c0027","source_rev":1,"text":"老遠就能看到他 鑽石加身","status":"approved"}
-{"cue_id":"music_dc936c54_c0028","source_rev":1,"text":"二線遊行隊伍裏的人都在說：“我操”","status":"approved"}
+{"cue_id":"music_dc936c54_c0072","source_rev":1,"text":"金飾閃閃發亮，把那幫狗孃養的晃瞎","status":"approved"}
+{"cue_id":"music_dc936c54_c0028","source_rev":1,"text":"二線遊行隊伍裏的黑鬼都在說：“我操”","status":"approved"}
+{"cue_id":"music_dc936c54_c0073","source_rev":1,"text":"穿着最體面的衣服說：“Juve 可真讓我服了”","status":"approved"}
+{"cue_id":"music_dc936c54_c0074","source_rev":1,"text":"bling bling 每次我降臨你的城市","status":"approved"}
+{"cue_id":"music_dc936c54_c0075","source_rev":1,"text":"閃啊閃，小指戒指值五十萬","status":"approved"}
 {"cue_id":"music_dc936c54_c0029","source_rev":1,"text":"bling bling 每次買新車時","status":"approved"}
+{"cue_id":"music_dc936c54_c0076","source_rev":1,"text":"閃啊閃，橫濱輪胎配 Lorinser 輪圈，閃啊閃","status":"approved"}
 {"cue_id":"music_dc936c54_c0030","source_rev":1,"text":"bling bling 每次我降臨你的城市","status":"approved"}
+{"cue_id":"music_dc936c54_c0077","source_rev":1,"text":"閃啊閃，小指戒指值五十萬","status":"approved"}
 {"cue_id":"music_dc936c54_c0031","source_rev":1,"text":"bling bling 每次買新車時","status":"approved"}
-{"cue_id":"music_dc936c54_c0032","source_rev":1,"text":"我就是那個渾身鑽石的狠人","status":"approved"}
+{"cue_id":"music_dc936c54_c0078","source_rev":1,"text":"閃啊閃，橫濱輪胎配 Lorinser 輪圈，閃啊閃","status":"approved"}
+{"cue_id":"music_dc936c54_c0032","source_rev":1,"text":"我就是那個渾身鑽石的黑鬼","status":"approved"}
 {"cue_id":"music_dc936c54_c0033","source_rev":1,"text":"價錢不到二十的東西，戴在我身上就不合適","status":"approved"}
 {"cue_id":"music_dc936c54_c0034","source_rev":1,"text":"每天從頭到腳都在炫富","status":"approved"}
-{"cue_id":"music_dc936c54_c0035","source_rev":1,"text":"路人驚歎\"看那鍍鉻大奔\"","status":"approved"}
+{"cue_id":"music_dc936c54_c0079","source_rev":1,"text":"我的錢多得看不到頭，你不知道我就是 B.G.","status":"approved"}
+{"cue_id":"music_dc936c54_c0080","source_rev":1,"text":"我在別人家裏搞他們的女人","status":"approved"}
+{"cue_id":"music_dc936c54_c0035","source_rev":1,"text":"黑鬼們都這樣：“看那輛鍍鉻大奔”","status":"approved"}
 {"cue_id":"music_dc936c54_c0036","source_rev":1,"text":"我這幫兄弟個個都戴着鑽石","status":"approved"}
 {"cue_id":"music_dc936c54_c0037","source_rev":1,"text":"脖子上手腕抵得上一棟別墅","status":"approved"}
 {"cue_id":"music_dc936c54_c0038","source_rev":1,"text":"我那婊子Baby正弄一輛特別定製的車","status":"approved"}
 {"cue_id":"music_dc936c54_c0039","source_rev":1,"text":"梅賽德斯700 V14引擎","status":"approved"}
-{"cue_id":"music_dc936c54_c0040","source_rev":1,"text":"我知道你們這些傢伙不敢相信","status":"approved"}
-{"cue_id":"music_dc936c54_c0041","source_rev":1,"text":"真想看你們嫉妒的嘴臉","status":"approved"}
-{"cue_id":"music_dc936c54_c0042","source_rev":1,"text":"瞧瞧，夥計們得戴着墨鏡才能站在我旁邊","status":"approved"}
+{"cue_id":"music_dc936c54_c0041","source_rev":2,"text":"我知道你們這幫黑鬼不敢相信，我迫不及待想看那些眼紅的人看到這玩意時的表情","status":"approved"}
+{"cue_id":"music_dc936c54_c0042","source_rev":1,"text":"瞧瞧，黑鬼們得戴着墨鏡才能站在我旁邊","status":"approved"}
+{"cue_id":"music_dc936c54_c0081","source_rev":1,"text":"有人說：小子，把項鍊摘了，晃得我看不見","status":"approved"}
 {"cue_id":"music_dc936c54_c0043","source_rev":1,"text":"電話整天bling bling響不停","status":"approved"}
 {"cue_id":"music_dc936c54_c0044","source_rev":1,"text":"耳環一英里外都閃瞎眼","status":"approved"}
 {"cue_id":"music_dc936c54_c0045","source_rev":1,"text":"bling bling 每次我降臨你的城市","status":"approved"}
+{"cue_id":"music_dc936c54_c0082","source_rev":1,"text":"閃啊閃，小指戒指值五十萬","status":"approved"}
 {"cue_id":"music_dc936c54_c0046","source_rev":1,"text":"bling bling 每次買新車時","status":"approved"}
+{"cue_id":"music_dc936c54_c0083","source_rev":1,"text":"閃啊閃，橫濱輪胎配 Lorinser 輪圈，閃啊閃","status":"approved"}
 {"cue_id":"music_dc936c54_c0047","source_rev":1,"text":"bling bling 每次我降臨你的城市","status":"approved"}
+{"cue_id":"music_dc936c54_c0084","source_rev":1,"text":"閃啊閃，小指戒指值五十萬","status":"approved"}
 {"cue_id":"music_dc936c54_c0048","source_rev":1,"text":"bling bling 每次買新車時","status":"approved"}
+{"cue_id":"music_dc936c54_c0085","source_rev":1,"text":"閃啊閃，橫濱輪胎配 Lorinser 輪圈，閃啊閃","status":"approved"}
 {"cue_id":"music_ddfc581e_c0001","source_rev":1,"text":"寶貝，求你別走。","status":"approved"}
 {"cue_id":"music_ddfc581e_c0002","source_rev":1,"text":"寶貝，求你別走。","status":"approved"}
 {"cue_id":"music_ddfc581e_c0003","source_rev":1,"text":"寶貝，求你別回新奧爾良。","status":"approved"}

@@ -3,5 +3,15 @@
   "unit_id": "music/songs/bucket-w",
   "title": "music: songs / bucket-w",
   "source_language": "en",
-  "retired_ids": []
+  "retired_ids": [
+    "music_be396dcc_c0002",
+    "music_be396dcc_c0004",
+    "music_be396dcc_c0007",
+    "music_be396dcc_c0008",
+    "music_be396dcc_c0031",
+    "music_be396dcc_c0045",
+    "music_be396dcc_c0056",
+    "music_be396dcc_c0061",
+    "music_be396dcc_c0062"
+  ]
 }

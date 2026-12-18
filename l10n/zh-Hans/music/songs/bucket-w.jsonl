@@ -1347,68 +1347,88 @@
 {"cue_id":"music_bd1bdbbf_c0017","source_rev":1,"text":"时尚啊 扮演你的角色","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0018","source_rev":1,"text":"成为劳动者","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0019","source_rev":1,"text":"时尚啊 扮演你的角色","status":"approved"}
-{"cue_id":"music_be396dcc_c0001","source_rev":1,"text":"试音，试音","status":"approved"}
-{"cue_id":"music_be396dcc_c0002","source_rev":1,"text":"耶","status":"approved"}
-{"cue_id":"music_be396dcc_c0003","source_rev":1,"text":"举起来","status":"approved"}
-{"cue_id":"music_be396dcc_c0004","source_rev":1,"text":"哟哟","status":"approved"}
-{"cue_id":"music_be396dcc_c0005","source_rev":1,"text":"JT Money","status":"approved"}
-{"cue_id":"music_be396dcc_c0006","source_rev":1,"text":"举起来","status":"approved"}
-{"cue_id":"music_be396dcc_c0007","source_rev":1,"text":"JT Money","status":"approved"}
-{"cue_id":"music_be396dcc_c0008","source_rev":1,"text":"我喜欢，我喜欢，我喜欢，我喜欢","status":"approved"}
-{"cue_id":"music_be396dcc_c0009","source_rev":1,"text":"那是谁？那是谁？那是谁？那是谁？","status":"approved"}
-{"cue_id":"music_be396dcc_c0010","source_rev":1,"text":"我进到我的……哟，哪个冒牌黑鬼想跟我们这伙人混？","status":"approved"}
-{"cue_id":"music_be396dcc_c0011","source_rev":1,"text":"炫耀得好像你带着弹夹来的","status":"approved"}
+{"cue_id":"music_be396dcc_c0001","source_rev":2,"text":"耶","status":"approved"}
+{"cue_id":"music_be396dcc_c0003","source_rev":2,"text":"哟哟","status":"approved"}
+{"cue_id":"music_be396dcc_c0005","source_rev":2,"text":"举起来","status":"approved"}
+{"cue_id":"music_be396dcc_c0006","source_rev":2,"text":"举起手来（那是谁？），JT Money、Solé","status":"approved"}
+{"cue_id":"music_be396dcc_c0063","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0064","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0009","source_rev":2,"text":"那是谁，那是谁，那是谁，那是谁，那是谁，那是谁，谁？","status":"approved"}
+{"cue_id":"music_be396dcc_c0065","source_rev":1,"text":"哈？谁啊？谁啊？想混进我的团队","status":"approved"}
+{"cue_id":"music_be396dcc_c0010","source_rev":2,"text":"我进到我的……哟，哪个冒牌黑鬼想跟我们这伙人混？","status":"approved"}
+{"cue_id":"music_be396dcc_c0011","source_rev":2,"text":"炫耀得好像你带着弹夹来的","status":"approved"}
+{"cue_id":"music_be396dcc_c0066","source_rev":1,"text":"但真要动起手来，你会跟帮派一起上吗？","status":"approved"}
 {"cue_id":"music_be396dcc_c0012","source_rev":1,"text":"还是你只会舔别人屌","status":"approved"}
+{"cue_id":"music_be396dcc_c0067","source_rev":1,"text":"因为老兄，我不认识你，黑鬼，告诉我你跟谁混","status":"approved"}
 {"cue_id":"music_be396dcc_c0013","source_rev":1,"text":"如果你不是我们这伙的，你肯定会被划伤","status":"approved"}
-{"cue_id":"music_be396dcc_c0014","source_rev":1,"text":"怂包只会耍嘴皮子，真家伙才掌控地盘","status":"approved"}
-{"cue_id":"music_be396dcc_c0015","source_rev":1,"text":"在这片我们抽大麻，不碰药片","status":"approved"}
-{"cue_id":"music_be396dcc_c0016","source_rev":1,"text":"你们这些舔屌的可能是……","status":"approved"}
-{"cue_id":"music_be396dcc_c0017","source_rev":1,"text":"哎 哎 哎 哎 哎","status":"approved"}
-{"cue_id":"music_be396dcc_c0018","source_rev":1,"text":"哎 哎 黑鬼，耶","status":"approved"}
-{"cue_id":"music_be396dcc_c0019","source_rev":1,"text":"谁啊 谁啊 谁啊 谁啊 谁啊，嗯？","status":"approved"}
-{"cue_id":"music_be396dcc_c0020","source_rev":1,"text":"谁啊 谁啊 谁啊 想混进我的演出","status":"approved"}
-{"cue_id":"music_be396dcc_c0021","source_rev":1,"text":"哎 哎 哎 哎 哎 哎 哎 哎","status":"approved"}
-{"cue_id":"music_be396dcc_c0022","source_rev":1,"text":"谁啊 谁啊 谁啊 谁啊 谁啊","status":"approved"}
-{"cue_id":"music_be396dcc_c0023","source_rev":1,"text":"谁啊 谁啊 谁啊 想混进我的演出","status":"approved"}
-{"cue_id":"music_be396dcc_c0024","source_rev":1,"text":"我和姐妹们一大帮人出动，代表我们的地盘","status":"approved"}
-{"cue_id":"music_be396dcc_c0025","source_rev":1,"text":"一群辣妹婊子，我们出场就炸场","status":"approved"}
+{"cue_id":"music_be396dcc_c0014","source_rev":2,"text":"怂包只会耍嘴皮子，真正的黑鬼才掌控地盘","status":"approved"}
+{"cue_id":"music_be396dcc_c0015","source_rev":2,"text":"在这片我们抽大麻，不碰药片","status":"approved"}
+{"cue_id":"music_be396dcc_c0016","source_rev":2,"text":"你们这帮到处乱搞的黑鬼可能是条子，好吧","status":"approved"}
+{"cue_id":"music_be396dcc_c0017","source_rev":2,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0018","source_rev":2,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0019","source_rev":2,"text":"那是谁，那是谁，那是谁，那是谁，那是谁，那是谁，谁？","status":"approved"}
+{"cue_id":"music_be396dcc_c0020","source_rev":2,"text":"哈？谁啊？谁啊？想混进我的团队","status":"approved"}
+{"cue_id":"music_be396dcc_c0021","source_rev":2,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0068","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0022","source_rev":2,"text":"那是谁，那是谁，那是谁，那是谁，那是谁，那是谁，谁？","status":"approved"}
+{"cue_id":"music_be396dcc_c0023","source_rev":2,"text":"哈？谁啊？谁啊？想混进我的团队","status":"approved"}
+{"cue_id":"music_be396dcc_c0024","source_rev":2,"text":"我和姐妹们一大帮人出动，代表我们的地盘","status":"approved"}
+{"cue_id":"music_be396dcc_c0025","source_rev":2,"text":"一群穿得超潮的黑鬼，我们一出门就炸场","status":"approved"}
 {"cue_id":"music_be396dcc_c0026","source_rev":1,"text":"看那些黑鬼全愣住了，手机都掉了","status":"approved"}
-{"cue_id":"music_be396dcc_c0027","source_rev":1,"text":"问我从哪来的，因为他们想复制我","status":"approved"}
-{"cue_id":"music_be396dcc_c0028","source_rev":1,"text":"黑鬼，他们说那些搭讪的话，是想得到我","status":"approved"}
+{"cue_id":"music_be396dcc_c0027","source_rev":2,"text":"黑鬼们问我从哪来的，因为他们想复制我","status":"approved"}
+{"cue_id":"music_be396dcc_c0028","source_rev":2,"text":"他们吐的那些词，都想要我这套","status":"approved"}
 {"cue_id":"music_be396dcc_c0029","source_rev":1,"text":"但他们的水平太烂，我转身就走","status":"approved"}
-{"cue_id":"music_be396dcc_c0030","source_rev":1,"text":"那是谁？那是谁？那是谁？那是谁？","status":"approved"}
-{"cue_id":"music_be396dcc_c0031","source_rev":1,"text":"哈？","status":"approved"}
-{"cue_id":"music_be396dcc_c0032","source_rev":1,"text":"那是谁？那是谁？那是谁？","status":"approved"}
-{"cue_id":"music_be396dcc_c0033","source_rev":1,"text":"在这该死的地方我被视为传奇","status":"approved"}
-{"cue_id":"music_be396dcc_c0034","source_rev":1,"text":"这游戏里的老将，还在制造骚动","status":"approved"}
+{"cue_id":"music_be396dcc_c0069","source_rev":1,"text":"然后我听说你在乱搞，还跟所有朋友吹嘘你上了她","status":"approved"}
+{"cue_id":"music_be396dcc_c0070","source_rev":1,"text":"明知道你永远攀不上这套高级货，黑鬼，你真是疯了，说","status":"approved"}
+{"cue_id":"music_be396dcc_c0071","source_rev":1,"text":"“那是谁？那是谁？”（哎，呀，呀）没戏，吹了吧","status":"approved"}
+{"cue_id":"music_be396dcc_c0072","source_rev":1,"text":"你说你跟我们混，红区的人为这婊子大打出手","status":"approved"}
+{"cue_id":"music_be396dcc_c0073","source_rev":1,"text":"别否认，黑鬼，想都别想，黑鬼","status":"approved"}
+{"cue_id":"music_be396dcc_c0074","source_rev":1,"text":"你声称自己跟烈火般的女人睡过，黑鬼","status":"approved"}
+{"cue_id":"music_be396dcc_c0075","source_rev":1,"text":"不知道你的名字，但事实仍摆在那","status":"approved"}
+{"cue_id":"music_be396dcc_c0076","source_rev":1,"text":"你说你上过 Sol","status":"approved"}
+{"cue_id":"music_be396dcc_c0077","source_rev":1,"text":"每次我一转身，你就烧掉这条音轨","status":"approved"}
+{"cue_id":"music_be396dcc_c0078","source_rev":1,"text":"这帮黑鬼想说他们赚了一沓","status":"approved"}
+{"cue_id":"music_be396dcc_c0079","source_rev":1,"text":"少来这套，动动脑子","status":"approved"}
+{"cue_id":"music_be396dcc_c0080","source_rev":1,"text":"念着我的名字，却又问“那他妈到底是谁？”为什么","status":"approved"}
+{"cue_id":"music_be396dcc_c0081","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0082","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0083","source_rev":1,"text":"那是谁，那是谁，那是谁，那是谁，那是谁，那是谁，谁？","status":"approved"}
+{"cue_id":"music_be396dcc_c0084","source_rev":1,"text":"哈？谁啊？谁啊？想混进我的团队","status":"approved"}
+{"cue_id":"music_be396dcc_c0085","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0086","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0030","source_rev":2,"text":"那是谁，那是谁，那是谁，那是谁，那是谁，那是谁，谁？","status":"approved"}
+{"cue_id":"music_be396dcc_c0032","source_rev":2,"text":"哈？谁啊？谁啊？想混进我的团队","status":"approved"}
+{"cue_id":"music_be396dcc_c0033","source_rev":2,"text":"在这操蛋的地方我被视为传奇","status":"approved"}
+{"cue_id":"music_be396dcc_c0034","source_rev":2,"text":"这游戏里的老将，还在制造骚动","status":"approved"}
 {"cue_id":"music_be396dcc_c0035","source_rev":1,"text":"从没时间应付花招或蠢货","status":"approved"}
-{"cue_id":"music_be396dcc_c0036","source_rev":1,"text":"我只跟真家伙混，对废物没爱","status":"approved"}
-{"cue_id":"music_be396dcc_c0037","source_rev":1,"text":"这些小瘪三都想取代我的位置","status":"approved"}
-{"cue_id":"music_be396dcc_c0038","source_rev":1,"text":"却连门道都不懂，所以要么先下功夫熬资历","status":"approved"}
-{"cue_id":"music_be396dcc_c0039","source_rev":1,"text":"然后这些妞为J Baby疯狂","status":"approved"}
+{"cue_id":"music_be396dcc_c0036","source_rev":2,"text":"我只跟真家伙混，对废物没爱","status":"approved"}
+{"cue_id":"music_be396dcc_c0037","source_rev":2,"text":"这些矮个黑鬼都想取代我的位置","status":"approved"}
+{"cue_id":"music_be396dcc_c0038","source_rev":2,"text":"却连门道都不懂，所以要么先下功夫熬资历","status":"approved"}
+{"cue_id":"music_be396dcc_c0039","source_rev":2,"text":"然后这些骚货为了 J Baby 发疯","status":"approved"}
 {"cue_id":"music_be396dcc_c0040","source_rev":1,"text":"你表达爱的方式就是付钱给我","status":"approved"}
-{"cue_id":"music_be396dcc_c0041","source_rev":1,"text":"我的本事真狠，简直可以说我疯了","status":"approved"}
-{"cue_id":"music_be396dcc_c0042","source_rev":1,"text":"要知道，我让兄弟们兴奋又亢奋，就像一条条白粉","status":"approved"}
-{"cue_id":"music_be396dcc_c0043","source_rev":1,"text":"混蛋们全来管老子的生意","status":"approved"}
-{"cue_id":"music_be396dcc_c0044","source_rev":1,"text":"想质问我就像随堂测验","status":"approved"}
-{"cue_id":"music_be396dcc_c0045","source_rev":1,"text":"兄弟，这是什么？","status":"approved"}
-{"cue_id":"music_be396dcc_c0046","source_rev":1,"text":"哎 哎 哎，哎 哎 哎 哎 哎 哎 哎","status":"approved"}
-{"cue_id":"music_be396dcc_c0047","source_rev":1,"text":"谁啊？谁啊？谁啊？谁啊？谁啊？","status":"approved"}
-{"cue_id":"music_be396dcc_c0048","source_rev":1,"text":"哈？谁啊？谁啊？想混进我的团队","status":"approved"}
-{"cue_id":"music_be396dcc_c0049","source_rev":1,"text":"哎 哎 哎，哎 哎 哎 哎 哎 哎 哎","status":"approved"}
-{"cue_id":"music_be396dcc_c0050","source_rev":1,"text":"谁啊？谁啊？谁啊？谁啊？谁啊？","status":"approved"}
-{"cue_id":"music_be396dcc_c0051","source_rev":1,"text":"哈？谁啊？谁啊？想混进我的团队","status":"approved"}
-{"cue_id":"music_be396dcc_c0052","source_rev":1,"text":"我们疯得很，我们掌控全场","status":"approved"}
-{"cue_id":"music_be396dcc_c0053","source_rev":1,"text":"你想要名气，那不算啥","status":"approved"}
-{"cue_id":"music_be396dcc_c0054","source_rev":1,"text":"我们疯得很，我们掌控全场","status":"approved"}
-{"cue_id":"music_be396dcc_c0055","source_rev":1,"text":"你想要名气，那不算啥","status":"approved"}
-{"cue_id":"music_be396dcc_c0056","source_rev":1,"text":"好吧","status":"approved"}
-{"cue_id":"music_be396dcc_c0057","source_rev":1,"text":"哎 哎 哎，哎 哎 哎 哎 哎 哎 哎","status":"approved"}
-{"cue_id":"music_be396dcc_c0058","source_rev":1,"text":"谁啊？谁啊？谁啊？谁啊？谁啊？","status":"approved"}
-{"cue_id":"music_be396dcc_c0059","source_rev":1,"text":"哈？谁啊？谁啊？想混进我的团队","status":"approved"}
-{"cue_id":"music_be396dcc_c0060","source_rev":1,"text":"呼提呼，呼提呼，呼提呼，呼提呼","status":"approved"}
-{"cue_id":"music_be396dcc_c0061","source_rev":1,"text":"哈？","status":"approved"}
-{"cue_id":"music_be396dcc_c0062","source_rev":1,"text":"想进入我的节奏","status":"approved"}
+{"cue_id":"music_be396dcc_c0041","source_rev":2,"text":"游戏室已经关门，别踏进我的地盘","status":"approved"}
+{"cue_id":"music_be396dcc_c0042","source_rev":1,"text":"要知道，我让黑鬼们兴奋又亢奋，就像一条条白粉","status":"approved"}
+{"cue_id":"music_be396dcc_c0043","source_rev":2,"text":"狗娘养的都来掺和黑鬼的生意","status":"approved"}
+{"cue_id":"music_be396dcc_c0044","source_rev":2,"text":"像突击测验一样盘问我的破事，黑鬼，这算什么？好吧","status":"approved"}
+{"cue_id":"music_be396dcc_c0046","source_rev":2,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0087","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0047","source_rev":2,"text":"那是谁，那是谁，那是谁，那是谁，那是谁，那是谁，谁？","status":"approved"}
+{"cue_id":"music_be396dcc_c0048","source_rev":2,"text":"哈？谁啊？谁啊？想混进我的团队","status":"approved"}
+{"cue_id":"music_be396dcc_c0049","source_rev":2,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0088","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0050","source_rev":2,"text":"那是谁，那是谁，那是谁，那是谁，那是谁，那是谁，谁？","status":"approved"}
+{"cue_id":"music_be396dcc_c0051","source_rev":2,"text":"哈？谁啊？谁啊？想混进我的团队","status":"approved"}
+{"cue_id":"music_be396dcc_c0052","source_rev":2,"text":"我们嗨翻了，黑鬼，我们掌控全场，黑鬼","status":"approved"}
+{"cue_id":"music_be396dcc_c0053","source_rev":2,"text":"你想开干吗，黑鬼？这不算什么，黑鬼","status":"approved"}
+{"cue_id":"music_be396dcc_c0054","source_rev":2,"text":"我们嗨翻了，黑鬼，我们掌控全场，黑鬼","status":"approved"}
+{"cue_id":"music_be396dcc_c0055","source_rev":2,"text":"你想开干吗，黑鬼？这不算什么，黑鬼，好吧","status":"approved"}
+{"cue_id":"music_be396dcc_c0057","source_rev":2,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0089","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是谁？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0058","source_rev":2,"text":"那是谁，那是谁，那是谁，那是谁，那是谁，那是谁，谁？","status":"approved"}
+{"cue_id":"music_be396dcc_c0059","source_rev":2,"text":"哈？谁啊？谁啊？想混进我的团队","status":"approved"}
+{"cue_id":"music_be396dcc_c0060","source_rev":2,"text":"那是谁，那是谁，那是谁，那是谁，那是谁，那是谁，谁？","status":"approved"}
+{"cue_id":"music_be396dcc_c0090","source_rev":1,"text":"那是谁，那是谁，那是谁，那是谁，那是谁，那是谁，谁？","status":"approved"}
+{"cue_id":"music_be396dcc_c0091","source_rev":1,"text":"那是谁，那是谁，那是谁，那是谁，那是谁，那是谁，谁？","status":"approved"}
 {"cue_id":"music_cc73653f_c0001","source_rev":1,"text":"我跑了一英里又一英里又一英里","status":"approved"}
 {"cue_id":"music_cc73653f_c0002","source_rev":1,"text":"因为我的信念坚定，我无所畏惧，我知道我是被选中的人","status":"approved"}
 {"cue_id":"music_cc73653f_c0003","source_rev":1,"text":"不断获胜是我们喜欢玩的游戏","status":"approved"}

@@ -3,5 +3,22 @@
   "unit_id": "music/songs/bucket-f",
   "title": "music: songs / bucket-f",
   "source_language": "en",
-  "retired_ids": []
+  "retired_ids": [
+    "music_7c89633c_c0002",
+    "music_7c89633c_c0012",
+    "music_7c89633c_c0014",
+    "music_7c89633c_c0016",
+    "music_7c89633c_c0019",
+    "music_7c89633c_c0023",
+    "music_7c89633c_c0026",
+    "music_7c89633c_c0029",
+    "music_7c89633c_c0039",
+    "music_7c89633c_c0040",
+    "music_aa4921f7_c0002",
+    "music_fec88187_c0009",
+    "music_fec88187_c0011",
+    "music_fec88187_c0021",
+    "music_fec88187_c0022",
+    "music_fec88187_c0025"
+  ]
 }

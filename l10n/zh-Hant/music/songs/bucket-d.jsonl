@@ -654,38 +654,90 @@
 {"cue_id":"music_44a46924_c0016","source_rev":1,"text":"在另一側與我相會","status":"approved"}
 {"cue_id":"music_44a46924_c0017","source_rev":1,"text":"織夢者 相信你能帶我穿越長夜","status":"approved"}
 {"cue_id":"music_44a46924_c0018","source_rev":1,"text":"織夢者 相信我們能抵達晨光","status":"approved"}
-{"cue_id":"music_4a8a0022_c0001","source_rev":1,"text":"緊急情況！","status":"approved"}
-{"cue_id":"music_4a8a0022_c0002","source_rev":1,"text":"醫生 我體內有種感覺","status":"approved"}
+{"cue_id":"music_4a8a0022_c0001","source_rev":2,"text":"緊急情況——呼叫節拍醫生——緊急情況","status":"approved"}
+{"cue_id":"music_4a8a0022_c0002","source_rev":2,"text":"醫生 我體內有種感覺","status":"approved"}
 {"cue_id":"music_4a8a0022_c0003","source_rev":1,"text":"在我內心深處翻湧","status":"approved"}
-{"cue_id":"music_4a8a0022_c0004","source_rev":1,"text":"在我內心深處翻湧 噢！","status":"approved"}
+{"cue_id":"music_4a8a0022_c0004","source_rev":2,"text":"在我內心深處翻湧","status":"approved"}
 {"cue_id":"music_4a8a0022_c0005","source_rev":1,"text":"我就是控制不住我的雙腳","status":"approved"}
 {"cue_id":"music_4a8a0022_c0006","source_rev":1,"text":"每當聽見這節奏","status":"approved"}
 {"cue_id":"music_4a8a0022_c0007","source_rev":1,"text":"每當聽見這節奏","status":"approved"}
-{"cue_id":"music_4a8a0022_c0008","source_rev":1,"text":"嘿 醫生 能否給我些","status":"approved"}
+{"cue_id":"music_4a8a0022_c0008","source_rev":2,"text":"嘿 醫生 能否給我些","status":"approved"}
 {"cue_id":"music_4a8a0022_c0009","source_rev":1,"text":"止痛的良方","status":"approved"}
 {"cue_id":"music_4a8a0022_c0010","source_rev":1,"text":"止痛的良方","status":"approved"}
 {"cue_id":"music_4a8a0022_c0011","source_rev":1,"text":"若你不及時相助","status":"approved"}
 {"cue_id":"music_4a8a0022_c0012","source_rev":1,"text":"我就要精神崩潰","status":"approved"}
 {"cue_id":"music_4a8a0022_c0013","source_rev":1,"text":"即將陷入瘋狂","status":"approved"}
 {"cue_id":"music_4a8a0022_c0014","source_rev":1,"text":"我實在不知道 不知道","status":"approved"}
-{"cue_id":"music_4a8a0022_c0015","source_rev":1,"text":"該如何應付你","status":"approved"}
+{"cue_id":"music_4a8a0022_c0015","source_rev":2,"text":"該如何應付你","status":"approved"}
+{"cue_id":"music_4a8a0022_c0033","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0034","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0035","source_rev":1,"text":"節拍醫生。","status":"approved"}
 {"cue_id":"music_4a8a0022_c0016","source_rev":1,"text":"我實在不知道 不知道","status":"approved"}
-{"cue_id":"music_4a8a0022_c0017","source_rev":1,"text":"幫幫我 節拍醫生","status":"approved"}
-{"cue_id":"music_4a8a0022_c0018","source_rev":1,"text":"這狂熱症狀我無法抑制","status":"approved"}
+{"cue_id":"music_4a8a0022_c0017","source_rev":2,"text":"幫幫我 節拍醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0036","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0037","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0038","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0039","source_rev":1,"text":"節拍醫生。","status":"approved"}
+{"cue_id":"music_4a8a0022_c0040","source_rev":1,"text":"幫幫我 節拍醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0041","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0042","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0043","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0044","source_rev":1,"text":"節拍醫生。","status":"approved"}
+{"cue_id":"music_4a8a0022_c0045","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0046","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0047","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0048","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0049","source_rev":1,"text":"節拍醫生。","status":"approved"}
+{"cue_id":"music_4a8a0022_c0050","source_rev":1,"text":"說","status":"approved"}
+{"cue_id":"music_4a8a0022_c0051","source_rev":1,"text":"說","status":"approved"}
+{"cue_id":"music_4a8a0022_c0052","source_rev":1,"text":"說","status":"approved"}
+{"cue_id":"music_4a8a0022_c0018","source_rev":2,"text":"這狂熱症狀我無法抑制","status":"approved"}
 {"cue_id":"music_4a8a0022_c0019","source_rev":1,"text":"我無法抑制","status":"approved"}
 {"cue_id":"music_4a8a0022_c0020","source_rev":1,"text":"音樂讓我的身體舞動","status":"approved"}
 {"cue_id":"music_4a8a0022_c0021","source_rev":1,"text":"讓我的靈魂震顫","status":"approved"}
 {"cue_id":"music_4a8a0022_c0022","source_rev":1,"text":"讓我的靈魂震顫","status":"approved"}
-{"cue_id":"music_4a8a0022_c0023","source_rev":1,"text":"醫生 快給我解藥","status":"approved"}
-{"cue_id":"music_4a8a0022_c0024","source_rev":1,"text":"我正熊熊燃燒","status":"approved"}
-{"cue_id":"music_4a8a0022_c0025","source_rev":1,"text":"是的 熊熊燃燒","status":"approved"}
-{"cue_id":"music_4a8a0022_c0026","source_rev":1,"text":"否則我們將消亡","status":"approved"}
+{"cue_id":"music_4a8a0022_c0053","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0023","source_rev":2,"text":"醫生 快給我解藥","status":"approved"}
+{"cue_id":"music_4a8a0022_c0024","source_rev":2,"text":"我正熊熊燃燒","status":"approved"}
+{"cue_id":"music_4a8a0022_c0025","source_rev":2,"text":"我渾身發燙。","status":"approved"}
+{"cue_id":"music_4a8a0022_c0054","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0026","source_rev":2,"text":"你得找到解藥，否則我們會死","status":"approved"}
 {"cue_id":"music_4a8a0022_c0027","source_rev":1,"text":"是的 即將消亡","status":"approved"}
-{"cue_id":"music_4a8a0022_c0028","source_rev":1,"text":"我實在不知道 不知道","status":"approved"}
-{"cue_id":"music_4a8a0022_c0029","source_rev":1,"text":"該如何應付你","status":"approved"}
-{"cue_id":"music_4a8a0022_c0030","source_rev":1,"text":"我實在不知道 不知道","status":"approved"}
-{"cue_id":"music_4a8a0022_c0031","source_rev":1,"text":"醫生 求你快來救治我","status":"approved"}
-{"cue_id":"music_4a8a0022_c0032","source_rev":1,"text":"快去找節拍醫生診治","status":"approved"}
+{"cue_id":"music_4a8a0022_c0028","source_rev":2,"text":"我實在不知道 不知道","status":"approved"}
+{"cue_id":"music_4a8a0022_c0055","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0056","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0057","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0058","source_rev":1,"text":"節拍醫生。","status":"approved"}
+{"cue_id":"music_4a8a0022_c0059","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0060","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0061","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0062","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0063","source_rev":1,"text":"節拍醫生。","status":"approved"}
+{"cue_id":"music_4a8a0022_c0064","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0065","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0066","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0067","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0068","source_rev":1,"text":"節拍醫生。","status":"approved"}
+{"cue_id":"music_4a8a0022_c0069","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0070","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0071","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0072","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0073","source_rev":1,"text":"節拍醫生。","status":"approved"}
+{"cue_id":"music_4a8a0022_c0074","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0031","source_rev":2,"text":"醫生 求你快來救治我","status":"approved"}
+{"cue_id":"music_4a8a0022_c0075","source_rev":1,"text":"你得幫幫我","status":"approved"}
+{"cue_id":"music_4a8a0022_c0076","source_rev":1,"text":"你得幫幫我","status":"approved"}
+{"cue_id":"music_4a8a0022_c0077","source_rev":1,"text":"如果你的雙腳怎麼也停不下來","status":"approved"}
+{"cue_id":"music_4a8a0022_c0032","source_rev":2,"text":"快去找節拍醫生診治","status":"approved"}
+{"cue_id":"music_4a8a0022_c0078","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0079","source_rev":1,"text":"醫生 求你快來救治我","status":"approved"}
+{"cue_id":"music_4a8a0022_c0080","source_rev":1,"text":"你得幫幫我","status":"approved"}
+{"cue_id":"music_4a8a0022_c0081","source_rev":1,"text":"你得幫幫我","status":"approved"}
+{"cue_id":"music_4a8a0022_c0082","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0083","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0084","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0085","source_rev":1,"text":"醫生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0086","source_rev":1,"text":"節拍醫生。","status":"approved"}
 {"cue_id":"music_4af87e5a_c0001","source_rev":1,"text":"我看見你正注視着我","status":"approved"}
 {"cue_id":"music_4af87e5a_c0002","source_rev":1,"text":"你眼神已透露心動痕跡","status":"approved"}
 {"cue_id":"music_4af87e5a_c0003","source_rev":1,"text":"多想讓你靠近我的懷裏","status":"approved"}
@@ -1284,28 +1336,70 @@
 {"cue_id":"music_9dd059c2_c0032","source_rev":1,"text":"還一心想着親熱","status":"approved"}
 {"cue_id":"music_9dd059c2_c0033","source_rev":1,"text":"不，別醉醺醺地回家","status":"approved"}
 {"cue_id":"music_9dd059c2_c0034","source_rev":1,"text":"還一心想着親熱……","status":"approved"}
-{"cue_id":"music_a60da86b_c0001","source_rev":1,"text":"你儘可以想像","status":"approved"}
+{"cue_id":"music_a60da86b_c0023","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0024","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0025","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0026","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0027","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0028","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0029","source_rev":1,"text":"就是 DARE","status":"approved"}
+{"cue_id":"music_a60da86b_c0030","source_rev":1,"text":"就是 DARE","status":"approved"}
+{"cue_id":"music_a60da86b_c0031","source_rev":1,"text":"你得把它按在自己身上","status":"approved"}
+{"cue_id":"music_a60da86b_c0001","source_rev":2,"text":"你剛剛纔想到","status":"approved"}
 {"cue_id":"music_a60da86b_c0002","source_rev":1,"text":"這就是你做的事，寶貝","status":"approved"}
+{"cue_id":"music_a60da86b_c0032","source_rev":1,"text":"撐住，敢不敢","status":"approved"}
 {"cue_id":"music_a60da86b_c0003","source_rev":1,"text":"一起跳起來，動起來","status":"approved"}
 {"cue_id":"music_a60da86b_c0004","source_rev":1,"text":"來回跳動","status":"approved"}
+{"cue_id":"music_a60da86b_c0033","source_rev":1,"text":"感覺就像你親身經歷過，自己體會吧","status":"approved"}
 {"cue_id":"music_a60da86b_c0005","source_rev":1,"text":"從未造成傷害","status":"approved"}
 {"cue_id":"music_a60da86b_c0006","source_rev":1,"text":"從未造成傷害","status":"approved"}
+{"cue_id":"music_a60da86b_c0034","source_rev":1,"text":"就是 DARE","status":"approved"}
+{"cue_id":"music_a60da86b_c0035","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0036","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0037","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0038","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0039","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0040","source_rev":1,"text":"就是 DARE","status":"approved"}
+{"cue_id":"music_a60da86b_c0041","source_rev":1,"text":"就是 DARE","status":"approved"}
 {"cue_id":"music_a60da86b_c0007","source_rev":1,"text":"你得把它按在自己身上","status":"approved"}
-{"cue_id":"music_a60da86b_c0008","source_rev":1,"text":"你儘可以想像","status":"approved"}
+{"cue_id":"music_a60da86b_c0008","source_rev":2,"text":"你剛剛纔想到","status":"approved"}
 {"cue_id":"music_a60da86b_c0009","source_rev":1,"text":"這就是你做的事，寶貝","status":"approved"}
+{"cue_id":"music_a60da86b_c0042","source_rev":1,"text":"撐住，敢不敢","status":"approved"}
+{"cue_id":"music_a60da86b_c0043","source_rev":1,"text":"一起跳起來，動起來","status":"approved"}
 {"cue_id":"music_a60da86b_c0010","source_rev":1,"text":"來回跳動","status":"approved"}
+{"cue_id":"music_a60da86b_c0044","source_rev":1,"text":"感覺就像你親身經歷過，自己體會吧","status":"approved"}
 {"cue_id":"music_a60da86b_c0011","source_rev":1,"text":"從未造成傷害","status":"approved"}
 {"cue_id":"music_a60da86b_c0012","source_rev":1,"text":"從未造成傷害","status":"approved"}
+{"cue_id":"music_a60da86b_c0045","source_rev":1,"text":"就是 DARE","status":"approved"}
+{"cue_id":"music_a60da86b_c0046","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0047","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0048","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0049","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0050","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0051","source_rev":1,"text":"就是 DARE","status":"approved"}
 {"cue_id":"music_a60da86b_c0013","source_rev":1,"text":"從未造成傷害","status":"approved"}
 {"cue_id":"music_a60da86b_c0014","source_rev":1,"text":"從未造成傷害","status":"approved"}
-{"cue_id":"music_a60da86b_c0015","source_rev":1,"text":"你儘可以想像","status":"approved"}
+{"cue_id":"music_a60da86b_c0052","source_rev":1,"text":"就是 DARE","status":"approved"}
+{"cue_id":"music_a60da86b_c0053","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0054","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0055","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0056","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0057","source_rev":1,"text":"它要來了","status":"approved"}
+{"cue_id":"music_a60da86b_c0058","source_rev":1,"text":"就是 DARE","status":"approved"}
+{"cue_id":"music_a60da86b_c0059","source_rev":1,"text":"你得把它按在自己身上","status":"approved"}
+{"cue_id":"music_a60da86b_c0015","source_rev":2,"text":"你剛剛纔想到","status":"approved"}
 {"cue_id":"music_a60da86b_c0016","source_rev":1,"text":"這就是你做的事，寶貝","status":"approved"}
+{"cue_id":"music_a60da86b_c0060","source_rev":1,"text":"撐住，敢不敢","status":"approved"}
+{"cue_id":"music_a60da86b_c0061","source_rev":1,"text":"一起跳起來，動起來","status":"approved"}
 {"cue_id":"music_a60da86b_c0017","source_rev":1,"text":"來回跳動","status":"approved"}
-{"cue_id":"music_a60da86b_c0018","source_rev":1,"text":"……就像你親自在那兒。","status":"approved"}
-{"cue_id":"music_a60da86b_c0019","source_rev":1,"text":"想辦法搞定。","status":"approved"}
+{"cue_id":"music_a60da86b_c0018","source_rev":2,"text":"感覺就像你親身經歷過，自己體會吧","status":"approved"}
+{"cue_id":"music_a60da86b_c0062","source_rev":1,"text":"你得把它按在自己身上","status":"approved"}
+{"cue_id":"music_a60da86b_c0063","source_rev":1,"text":"你剛剛纔想到","status":"approved"}
 {"cue_id":"music_a60da86b_c0020","source_rev":1,"text":"這就是你做的事，寶貝","status":"approved"}
+{"cue_id":"music_a60da86b_c0064","source_rev":1,"text":"撐住，敢不敢","status":"approved"}
 {"cue_id":"music_a60da86b_c0021","source_rev":1,"text":"一起跳起來，動起來","status":"approved"}
 {"cue_id":"music_a60da86b_c0022","source_rev":1,"text":"來回跳動","status":"approved"}
+{"cue_id":"music_a60da86b_c0065","source_rev":1,"text":"感覺就像你親身經歷過，自己體會吧","status":"approved"}
 {"cue_id":"music_ad16ee6c_c0001","source_rev":1,"text":"過來看看窗外","status":"approved"}
 {"cue_id":"music_ad16ee6c_c0002","source_rev":1,"text":"崎嶇的路，銀色的雲。","status":"approved"}
 {"cue_id":"music_ad16ee6c_c0003","source_rev":1,"text":"你爲什麼會疑惑？","status":"approved"}

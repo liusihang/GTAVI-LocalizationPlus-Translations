@@ -3,5 +3,15 @@
   "unit_id": "music/songs/bucket-h",
   "title": "music: songs / bucket-h",
   "source_language": "en",
-  "retired_ids": []
+  "retired_ids": [
+    "music_8740b9b9_c0007",
+    "music_8740b9b9_c0010",
+    "music_8740b9b9_c0018",
+    "music_8740b9b9_c0019",
+    "music_8740b9b9_c0020",
+    "music_8740b9b9_c0021",
+    "music_8740b9b9_c0022",
+    "music_8740b9b9_c0023",
+    "music_8740b9b9_c0031"
+  ]
 }

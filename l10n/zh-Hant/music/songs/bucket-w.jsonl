@@ -1347,68 +1347,88 @@
 {"cue_id":"music_bd1bdbbf_c0017","source_rev":1,"text":"時尚啊 扮演你的角色","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0018","source_rev":1,"text":"成爲勞動者","status":"approved"}
 {"cue_id":"music_bd1bdbbf_c0019","source_rev":1,"text":"時尚啊 扮演你的角色","status":"approved"}
-{"cue_id":"music_be396dcc_c0001","source_rev":1,"text":"試音，試音","status":"approved"}
-{"cue_id":"music_be396dcc_c0002","source_rev":1,"text":"耶","status":"approved"}
-{"cue_id":"music_be396dcc_c0003","source_rev":1,"text":"舉起來","status":"approved"}
-{"cue_id":"music_be396dcc_c0004","source_rev":1,"text":"喲喲","status":"approved"}
-{"cue_id":"music_be396dcc_c0005","source_rev":1,"text":"JT Money","status":"approved"}
-{"cue_id":"music_be396dcc_c0006","source_rev":1,"text":"舉起來","status":"approved"}
-{"cue_id":"music_be396dcc_c0007","source_rev":1,"text":"JT Money","status":"approved"}
-{"cue_id":"music_be396dcc_c0008","source_rev":1,"text":"我喜歡，我喜歡，我喜歡，我喜歡","status":"approved"}
-{"cue_id":"music_be396dcc_c0009","source_rev":1,"text":"那是誰？那是誰？那是誰？那是誰？","status":"approved"}
-{"cue_id":"music_be396dcc_c0010","source_rev":1,"text":"我進到我的……喲，哪個冒牌黑鬼想跟我們這夥人混？","status":"approved"}
-{"cue_id":"music_be396dcc_c0011","source_rev":1,"text":"炫耀得好像你帶着彈夾來的","status":"approved"}
+{"cue_id":"music_be396dcc_c0001","source_rev":2,"text":"耶","status":"approved"}
+{"cue_id":"music_be396dcc_c0003","source_rev":2,"text":"喲喲","status":"approved"}
+{"cue_id":"music_be396dcc_c0005","source_rev":2,"text":"舉起來","status":"approved"}
+{"cue_id":"music_be396dcc_c0006","source_rev":2,"text":"舉起手來（那是誰？），JT Money、Solé","status":"approved"}
+{"cue_id":"music_be396dcc_c0063","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是誰？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0064","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是誰？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0009","source_rev":2,"text":"那是誰，那是誰，那是誰，那是誰，那是誰，那是誰，誰？","status":"approved"}
+{"cue_id":"music_be396dcc_c0065","source_rev":1,"text":"哈？誰啊？誰啊？想混進我的團隊","status":"approved"}
+{"cue_id":"music_be396dcc_c0010","source_rev":2,"text":"我進到我的……喲，哪個冒牌黑鬼想跟我們這夥人混？","status":"approved"}
+{"cue_id":"music_be396dcc_c0011","source_rev":2,"text":"炫耀得好像你帶着彈夾來的","status":"approved"}
+{"cue_id":"music_be396dcc_c0066","source_rev":1,"text":"但真要動起手來，你會跟幫派一起上嗎？","status":"approved"}
 {"cue_id":"music_be396dcc_c0012","source_rev":1,"text":"還是你只會舔別人屌","status":"approved"}
+{"cue_id":"music_be396dcc_c0067","source_rev":1,"text":"因爲老兄，我不認識你，黑鬼，告訴我你跟誰混","status":"approved"}
 {"cue_id":"music_be396dcc_c0013","source_rev":1,"text":"如果你不是我們這夥的，你肯定會被劃傷","status":"approved"}
-{"cue_id":"music_be396dcc_c0014","source_rev":1,"text":"慫包只會耍嘴皮子，真傢伙才掌控地盤","status":"approved"}
-{"cue_id":"music_be396dcc_c0015","source_rev":1,"text":"在這片我們抽大麻，不碰藥片","status":"approved"}
-{"cue_id":"music_be396dcc_c0016","source_rev":1,"text":"你們這些舔屌的可能是……","status":"approved"}
-{"cue_id":"music_be396dcc_c0017","source_rev":1,"text":"哎 哎 哎 哎 哎","status":"approved"}
-{"cue_id":"music_be396dcc_c0018","source_rev":1,"text":"哎 哎 黑鬼，耶","status":"approved"}
-{"cue_id":"music_be396dcc_c0019","source_rev":1,"text":"誰啊 誰啊 誰啊 誰啊 誰啊，嗯？","status":"approved"}
-{"cue_id":"music_be396dcc_c0020","source_rev":1,"text":"誰啊 誰啊 誰啊 想混進我的演出","status":"approved"}
-{"cue_id":"music_be396dcc_c0021","source_rev":1,"text":"哎 哎 哎 哎 哎 哎 哎 哎","status":"approved"}
-{"cue_id":"music_be396dcc_c0022","source_rev":1,"text":"誰啊 誰啊 誰啊 誰啊 誰啊","status":"approved"}
-{"cue_id":"music_be396dcc_c0023","source_rev":1,"text":"誰啊 誰啊 誰啊 想混進我的演出","status":"approved"}
-{"cue_id":"music_be396dcc_c0024","source_rev":1,"text":"我和姐妹們一大幫人出動，代表我們的地盤","status":"approved"}
-{"cue_id":"music_be396dcc_c0025","source_rev":1,"text":"一羣辣妹婊子，我們出場就炸場","status":"approved"}
+{"cue_id":"music_be396dcc_c0014","source_rev":2,"text":"慫包只會耍嘴皮子，真正的黑鬼才掌控地盤","status":"approved"}
+{"cue_id":"music_be396dcc_c0015","source_rev":2,"text":"在這片我們抽大麻，不碰藥片","status":"approved"}
+{"cue_id":"music_be396dcc_c0016","source_rev":2,"text":"你們這幫到處亂搞的黑鬼可能是條子，好吧","status":"approved"}
+{"cue_id":"music_be396dcc_c0017","source_rev":2,"text":"哎，呀，呀，呀，呀，呀，呀（那是誰？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0018","source_rev":2,"text":"哎，呀，呀，呀，呀，呀，呀（那是誰？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0019","source_rev":2,"text":"那是誰，那是誰，那是誰，那是誰，那是誰，那是誰，誰？","status":"approved"}
+{"cue_id":"music_be396dcc_c0020","source_rev":2,"text":"哈？誰啊？誰啊？想混進我的團隊","status":"approved"}
+{"cue_id":"music_be396dcc_c0021","source_rev":2,"text":"哎，呀，呀，呀，呀，呀，呀（那是誰？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0068","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是誰？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0022","source_rev":2,"text":"那是誰，那是誰，那是誰，那是誰，那是誰，那是誰，誰？","status":"approved"}
+{"cue_id":"music_be396dcc_c0023","source_rev":2,"text":"哈？誰啊？誰啊？想混進我的團隊","status":"approved"}
+{"cue_id":"music_be396dcc_c0024","source_rev":2,"text":"我和姐妹們一大幫人出動，代表我們的地盤","status":"approved"}
+{"cue_id":"music_be396dcc_c0025","source_rev":2,"text":"一羣穿得超潮的黑鬼，我們一出門就炸場","status":"approved"}
 {"cue_id":"music_be396dcc_c0026","source_rev":1,"text":"看那些黑鬼全愣住了，手機都掉了","status":"approved"}
-{"cue_id":"music_be396dcc_c0027","source_rev":1,"text":"問我從哪來的，因爲他們想複製我","status":"approved"}
-{"cue_id":"music_be396dcc_c0028","source_rev":1,"text":"黑鬼，他們說那些搭訕的話，是想得到我","status":"approved"}
+{"cue_id":"music_be396dcc_c0027","source_rev":2,"text":"黑鬼們問我從哪來的，因爲他們想複製我","status":"approved"}
+{"cue_id":"music_be396dcc_c0028","source_rev":2,"text":"他們吐的那些詞，都想要我這套","status":"approved"}
 {"cue_id":"music_be396dcc_c0029","source_rev":1,"text":"但他們的水平太爛，我轉身就走","status":"approved"}
-{"cue_id":"music_be396dcc_c0030","source_rev":1,"text":"那是誰？那是誰？那是誰？那是誰？","status":"approved"}
-{"cue_id":"music_be396dcc_c0031","source_rev":1,"text":"哈？","status":"approved"}
-{"cue_id":"music_be396dcc_c0032","source_rev":1,"text":"那是誰？那是誰？那是誰？","status":"approved"}
-{"cue_id":"music_be396dcc_c0033","source_rev":1,"text":"在這該死的地方我被視爲傳奇","status":"approved"}
-{"cue_id":"music_be396dcc_c0034","source_rev":1,"text":"這遊戲裏的老將，還在製造騷動","status":"approved"}
+{"cue_id":"music_be396dcc_c0069","source_rev":1,"text":"然後我聽說你在亂搞，還跟所有朋友吹噓你上了她","status":"approved"}
+{"cue_id":"music_be396dcc_c0070","source_rev":1,"text":"明知道你永遠攀不上這套高級貨，黑鬼，你真是瘋了，說","status":"approved"}
+{"cue_id":"music_be396dcc_c0071","source_rev":1,"text":"“那是誰？那是誰？”（哎，呀，呀）沒戲，吹了吧","status":"approved"}
+{"cue_id":"music_be396dcc_c0072","source_rev":1,"text":"你說你跟我們混，紅區的人爲這婊子大打出手","status":"approved"}
+{"cue_id":"music_be396dcc_c0073","source_rev":1,"text":"別否認，黑鬼，想都別想，黑鬼","status":"approved"}
+{"cue_id":"music_be396dcc_c0074","source_rev":1,"text":"你聲稱自己跟烈火般的女人睡過，黑鬼","status":"approved"}
+{"cue_id":"music_be396dcc_c0075","source_rev":1,"text":"不知道你的名字，但事實仍擺在那","status":"approved"}
+{"cue_id":"music_be396dcc_c0076","source_rev":1,"text":"你說你上過 Sol","status":"approved"}
+{"cue_id":"music_be396dcc_c0077","source_rev":1,"text":"每次我一轉身，你就燒掉這條音軌","status":"approved"}
+{"cue_id":"music_be396dcc_c0078","source_rev":1,"text":"這幫黑鬼想說他們賺了一沓","status":"approved"}
+{"cue_id":"music_be396dcc_c0079","source_rev":1,"text":"少來這套，動動腦子","status":"approved"}
+{"cue_id":"music_be396dcc_c0080","source_rev":1,"text":"念着我的名字，卻又問“那他媽到底是誰？”爲什麼","status":"approved"}
+{"cue_id":"music_be396dcc_c0081","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是誰？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0082","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是誰？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0083","source_rev":1,"text":"那是誰，那是誰，那是誰，那是誰，那是誰，那是誰，誰？","status":"approved"}
+{"cue_id":"music_be396dcc_c0084","source_rev":1,"text":"哈？誰啊？誰啊？想混進我的團隊","status":"approved"}
+{"cue_id":"music_be396dcc_c0085","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是誰？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0086","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是誰？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0030","source_rev":2,"text":"那是誰，那是誰，那是誰，那是誰，那是誰，那是誰，誰？","status":"approved"}
+{"cue_id":"music_be396dcc_c0032","source_rev":2,"text":"哈？誰啊？誰啊？想混進我的團隊","status":"approved"}
+{"cue_id":"music_be396dcc_c0033","source_rev":2,"text":"在這操蛋的地方我被視爲傳奇","status":"approved"}
+{"cue_id":"music_be396dcc_c0034","source_rev":2,"text":"這遊戲裏的老將，還在製造騷動","status":"approved"}
 {"cue_id":"music_be396dcc_c0035","source_rev":1,"text":"從沒時間應付花招或蠢貨","status":"approved"}
-{"cue_id":"music_be396dcc_c0036","source_rev":1,"text":"我只跟真傢伙混，對廢物沒愛","status":"approved"}
-{"cue_id":"music_be396dcc_c0037","source_rev":1,"text":"這些小癟三都想取代我的位置","status":"approved"}
-{"cue_id":"music_be396dcc_c0038","source_rev":1,"text":"卻連門道都不懂，所以要麼先下功夫熬資歷","status":"approved"}
-{"cue_id":"music_be396dcc_c0039","source_rev":1,"text":"然後這些妞爲J Baby瘋狂","status":"approved"}
+{"cue_id":"music_be396dcc_c0036","source_rev":2,"text":"我只跟真傢伙混，對廢物沒愛","status":"approved"}
+{"cue_id":"music_be396dcc_c0037","source_rev":2,"text":"這些矮個黑鬼都想取代我的位置","status":"approved"}
+{"cue_id":"music_be396dcc_c0038","source_rev":2,"text":"卻連門道都不懂，所以要麼先下功夫熬資歷","status":"approved"}
+{"cue_id":"music_be396dcc_c0039","source_rev":2,"text":"然後這些騷貨爲了 J Baby 發瘋","status":"approved"}
 {"cue_id":"music_be396dcc_c0040","source_rev":1,"text":"你表達愛的方式就是付錢給我","status":"approved"}
-{"cue_id":"music_be396dcc_c0041","source_rev":1,"text":"我的本事真狠，簡直可以說我瘋了","status":"approved"}
-{"cue_id":"music_be396dcc_c0042","source_rev":1,"text":"要知道，我讓兄弟們興奮又亢奮，就像一條條白粉","status":"approved"}
-{"cue_id":"music_be396dcc_c0043","source_rev":1,"text":"混蛋們全來管老子的生意","status":"approved"}
-{"cue_id":"music_be396dcc_c0044","source_rev":1,"text":"想質問我就像隨堂測驗","status":"approved"}
-{"cue_id":"music_be396dcc_c0045","source_rev":1,"text":"兄弟，這是什麼？","status":"approved"}
-{"cue_id":"music_be396dcc_c0046","source_rev":1,"text":"哎 哎 哎，哎 哎 哎 哎 哎 哎 哎","status":"approved"}
-{"cue_id":"music_be396dcc_c0047","source_rev":1,"text":"誰啊？誰啊？誰啊？誰啊？誰啊？","status":"approved"}
-{"cue_id":"music_be396dcc_c0048","source_rev":1,"text":"哈？誰啊？誰啊？想混進我的團隊","status":"approved"}
-{"cue_id":"music_be396dcc_c0049","source_rev":1,"text":"哎 哎 哎，哎 哎 哎 哎 哎 哎 哎","status":"approved"}
-{"cue_id":"music_be396dcc_c0050","source_rev":1,"text":"誰啊？誰啊？誰啊？誰啊？誰啊？","status":"approved"}
-{"cue_id":"music_be396dcc_c0051","source_rev":1,"text":"哈？誰啊？誰啊？想混進我的團隊","status":"approved"}
-{"cue_id":"music_be396dcc_c0052","source_rev":1,"text":"我們瘋得很，我們掌控全場","status":"approved"}
-{"cue_id":"music_be396dcc_c0053","source_rev":1,"text":"你想要名氣，那不算啥","status":"approved"}
-{"cue_id":"music_be396dcc_c0054","source_rev":1,"text":"我們瘋得很，我們掌控全場","status":"approved"}
-{"cue_id":"music_be396dcc_c0055","source_rev":1,"text":"你想要名氣，那不算啥","status":"approved"}
-{"cue_id":"music_be396dcc_c0056","source_rev":1,"text":"好吧","status":"approved"}
-{"cue_id":"music_be396dcc_c0057","source_rev":1,"text":"哎 哎 哎，哎 哎 哎 哎 哎 哎 哎","status":"approved"}
-{"cue_id":"music_be396dcc_c0058","source_rev":1,"text":"誰啊？誰啊？誰啊？誰啊？誰啊？","status":"approved"}
-{"cue_id":"music_be396dcc_c0059","source_rev":1,"text":"哈？誰啊？誰啊？想混進我的團隊","status":"approved"}
-{"cue_id":"music_be396dcc_c0060","source_rev":1,"text":"呼提呼，呼提呼，呼提呼，呼提呼","status":"approved"}
-{"cue_id":"music_be396dcc_c0061","source_rev":1,"text":"哈？","status":"approved"}
-{"cue_id":"music_be396dcc_c0062","source_rev":1,"text":"想進入我的節奏","status":"approved"}
+{"cue_id":"music_be396dcc_c0041","source_rev":2,"text":"遊戲室已經關門，別踏進我的地盤","status":"approved"}
+{"cue_id":"music_be396dcc_c0042","source_rev":1,"text":"要知道，我讓黑鬼們興奮又亢奮，就像一條條白粉","status":"approved"}
+{"cue_id":"music_be396dcc_c0043","source_rev":2,"text":"狗孃養的都來摻和黑鬼的生意","status":"approved"}
+{"cue_id":"music_be396dcc_c0044","source_rev":2,"text":"像突擊測驗一樣盤問我的破事，黑鬼，這算什麼？好吧","status":"approved"}
+{"cue_id":"music_be396dcc_c0046","source_rev":2,"text":"哎，呀，呀，呀，呀，呀，呀（那是誰？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0087","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是誰？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0047","source_rev":2,"text":"那是誰，那是誰，那是誰，那是誰，那是誰，那是誰，誰？","status":"approved"}
+{"cue_id":"music_be396dcc_c0048","source_rev":2,"text":"哈？誰啊？誰啊？想混進我的團隊","status":"approved"}
+{"cue_id":"music_be396dcc_c0049","source_rev":2,"text":"哎，呀，呀，呀，呀，呀，呀（那是誰？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0088","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是誰？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0050","source_rev":2,"text":"那是誰，那是誰，那是誰，那是誰，那是誰，那是誰，誰？","status":"approved"}
+{"cue_id":"music_be396dcc_c0051","source_rev":2,"text":"哈？誰啊？誰啊？想混進我的團隊","status":"approved"}
+{"cue_id":"music_be396dcc_c0052","source_rev":2,"text":"我們嗨翻了，黑鬼，我們掌控全場，黑鬼","status":"approved"}
+{"cue_id":"music_be396dcc_c0053","source_rev":2,"text":"你想開幹嗎，黑鬼？這不算什麼，黑鬼","status":"approved"}
+{"cue_id":"music_be396dcc_c0054","source_rev":2,"text":"我們嗨翻了，黑鬼，我們掌控全場，黑鬼","status":"approved"}
+{"cue_id":"music_be396dcc_c0055","source_rev":2,"text":"你想開幹嗎，黑鬼？這不算什麼，黑鬼，好吧","status":"approved"}
+{"cue_id":"music_be396dcc_c0057","source_rev":2,"text":"哎，呀，呀，呀，呀，呀，呀（那是誰？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0089","source_rev":1,"text":"哎，呀，呀，呀，呀，呀，呀（那是誰？）","status":"approved"}
+{"cue_id":"music_be396dcc_c0058","source_rev":2,"text":"那是誰，那是誰，那是誰，那是誰，那是誰，那是誰，誰？","status":"approved"}
+{"cue_id":"music_be396dcc_c0059","source_rev":2,"text":"哈？誰啊？誰啊？想混進我的團隊","status":"approved"}
+{"cue_id":"music_be396dcc_c0060","source_rev":2,"text":"那是誰，那是誰，那是誰，那是誰，那是誰，那是誰，誰？","status":"approved"}
+{"cue_id":"music_be396dcc_c0090","source_rev":1,"text":"那是誰，那是誰，那是誰，那是誰，那是誰，那是誰，誰？","status":"approved"}
+{"cue_id":"music_be396dcc_c0091","source_rev":1,"text":"那是誰，那是誰，那是誰，那是誰，那是誰，那是誰，誰？","status":"approved"}
 {"cue_id":"music_cc73653f_c0001","source_rev":1,"text":"我跑了一英里又一英里又一英里","status":"approved"}
 {"cue_id":"music_cc73653f_c0002","source_rev":1,"text":"因爲我的信念堅定，我無所畏懼，我知道我是被選中的人","status":"approved"}
 {"cue_id":"music_cc73653f_c0003","source_rev":1,"text":"不斷獲勝是我們喜歡玩的遊戲","status":"approved"}

@@ -3,5 +3,11 @@
   "unit_id": "music/songs/bucket-l",
   "title": "music: songs / bucket-l",
   "source_language": "en",
-  "retired_ids": []
+  "retired_ids": [
+    "music_2d5e5d0e_c0011",
+    "music_2d5e5d0e_c0020",
+    "music_4e6fa284_c0001",
+    "music_77cf5e9a_c0015",
+    "music_77cf5e9a_c0018"
+  ]
 }

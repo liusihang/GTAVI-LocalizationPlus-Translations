@@ -3,5 +3,9 @@
   "unit_id": "music/songs/bucket-d",
   "title": "music: songs / bucket-d",
   "source_language": "en",
-  "retired_ids": []
+  "retired_ids": [
+    "music_4a8a0022_c0029",
+    "music_4a8a0022_c0030",
+    "music_a60da86b_c0019"
+  ]
 }

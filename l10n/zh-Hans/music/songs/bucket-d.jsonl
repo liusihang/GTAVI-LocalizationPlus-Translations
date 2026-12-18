@@ -654,38 +654,90 @@
 {"cue_id":"music_44a46924_c0016","source_rev":1,"text":"在另一侧与我相会","status":"approved"}
 {"cue_id":"music_44a46924_c0017","source_rev":1,"text":"织梦者 相信你能带我穿越长夜","status":"approved"}
 {"cue_id":"music_44a46924_c0018","source_rev":1,"text":"织梦者 相信我们能抵达晨光","status":"approved"}
-{"cue_id":"music_4a8a0022_c0001","source_rev":1,"text":"紧急情况！","status":"approved"}
-{"cue_id":"music_4a8a0022_c0002","source_rev":1,"text":"医生 我体内有种感觉","status":"approved"}
+{"cue_id":"music_4a8a0022_c0001","source_rev":2,"text":"紧急情况——呼叫节拍医生——紧急情况","status":"approved"}
+{"cue_id":"music_4a8a0022_c0002","source_rev":2,"text":"医生 我体内有种感觉","status":"approved"}
 {"cue_id":"music_4a8a0022_c0003","source_rev":1,"text":"在我内心深处翻涌","status":"approved"}
-{"cue_id":"music_4a8a0022_c0004","source_rev":1,"text":"在我内心深处翻涌 噢！","status":"approved"}
+{"cue_id":"music_4a8a0022_c0004","source_rev":2,"text":"在我内心深处翻涌","status":"approved"}
 {"cue_id":"music_4a8a0022_c0005","source_rev":1,"text":"我就是控制不住我的双脚","status":"approved"}
 {"cue_id":"music_4a8a0022_c0006","source_rev":1,"text":"每当听见这节奏","status":"approved"}
 {"cue_id":"music_4a8a0022_c0007","source_rev":1,"text":"每当听见这节奏","status":"approved"}
-{"cue_id":"music_4a8a0022_c0008","source_rev":1,"text":"嘿 医生 能否给我些","status":"approved"}
+{"cue_id":"music_4a8a0022_c0008","source_rev":2,"text":"嘿 医生 能否给我些","status":"approved"}
 {"cue_id":"music_4a8a0022_c0009","source_rev":1,"text":"止痛的良方","status":"approved"}
 {"cue_id":"music_4a8a0022_c0010","source_rev":1,"text":"止痛的良方","status":"approved"}
 {"cue_id":"music_4a8a0022_c0011","source_rev":1,"text":"若你不及时相助","status":"approved"}
 {"cue_id":"music_4a8a0022_c0012","source_rev":1,"text":"我就要精神崩溃","status":"approved"}
 {"cue_id":"music_4a8a0022_c0013","source_rev":1,"text":"即将陷入疯狂","status":"approved"}
 {"cue_id":"music_4a8a0022_c0014","source_rev":1,"text":"我实在不知道 不知道","status":"approved"}
-{"cue_id":"music_4a8a0022_c0015","source_rev":1,"text":"该如何应付你","status":"approved"}
+{"cue_id":"music_4a8a0022_c0015","source_rev":2,"text":"该如何应付你","status":"approved"}
+{"cue_id":"music_4a8a0022_c0033","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0034","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0035","source_rev":1,"text":"节拍医生。","status":"approved"}
 {"cue_id":"music_4a8a0022_c0016","source_rev":1,"text":"我实在不知道 不知道","status":"approved"}
-{"cue_id":"music_4a8a0022_c0017","source_rev":1,"text":"帮帮我 节拍医生","status":"approved"}
-{"cue_id":"music_4a8a0022_c0018","source_rev":1,"text":"这狂热症状我无法抑制","status":"approved"}
+{"cue_id":"music_4a8a0022_c0017","source_rev":2,"text":"帮帮我 节拍医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0036","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0037","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0038","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0039","source_rev":1,"text":"节拍医生。","status":"approved"}
+{"cue_id":"music_4a8a0022_c0040","source_rev":1,"text":"帮帮我 节拍医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0041","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0042","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0043","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0044","source_rev":1,"text":"节拍医生。","status":"approved"}
+{"cue_id":"music_4a8a0022_c0045","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0046","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0047","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0048","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0049","source_rev":1,"text":"节拍医生。","status":"approved"}
+{"cue_id":"music_4a8a0022_c0050","source_rev":1,"text":"说","status":"approved"}
+{"cue_id":"music_4a8a0022_c0051","source_rev":1,"text":"说","status":"approved"}
+{"cue_id":"music_4a8a0022_c0052","source_rev":1,"text":"说","status":"approved"}
+{"cue_id":"music_4a8a0022_c0018","source_rev":2,"text":"这狂热症状我无法抑制","status":"approved"}
 {"cue_id":"music_4a8a0022_c0019","source_rev":1,"text":"我无法抑制","status":"approved"}
 {"cue_id":"music_4a8a0022_c0020","source_rev":1,"text":"音乐让我的身体舞动","status":"approved"}
 {"cue_id":"music_4a8a0022_c0021","source_rev":1,"text":"让我的灵魂震颤","status":"approved"}
 {"cue_id":"music_4a8a0022_c0022","source_rev":1,"text":"让我的灵魂震颤","status":"approved"}
-{"cue_id":"music_4a8a0022_c0023","source_rev":1,"text":"医生 快给我解药","status":"approved"}
-{"cue_id":"music_4a8a0022_c0024","source_rev":1,"text":"我正熊熊燃烧","status":"approved"}
-{"cue_id":"music_4a8a0022_c0025","source_rev":1,"text":"是的 熊熊燃烧","status":"approved"}
-{"cue_id":"music_4a8a0022_c0026","source_rev":1,"text":"否则我们将消亡","status":"approved"}
+{"cue_id":"music_4a8a0022_c0053","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0023","source_rev":2,"text":"医生 快给我解药","status":"approved"}
+{"cue_id":"music_4a8a0022_c0024","source_rev":2,"text":"我正熊熊燃烧","status":"approved"}
+{"cue_id":"music_4a8a0022_c0025","source_rev":2,"text":"我浑身发烫。","status":"approved"}
+{"cue_id":"music_4a8a0022_c0054","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0026","source_rev":2,"text":"你得找到解药，否则我们会死","status":"approved"}
 {"cue_id":"music_4a8a0022_c0027","source_rev":1,"text":"是的 即将消亡","status":"approved"}
-{"cue_id":"music_4a8a0022_c0028","source_rev":1,"text":"我实在不知道 不知道","status":"approved"}
-{"cue_id":"music_4a8a0022_c0029","source_rev":1,"text":"该如何应付你","status":"approved"}
-{"cue_id":"music_4a8a0022_c0030","source_rev":1,"text":"我实在不知道 不知道","status":"approved"}
-{"cue_id":"music_4a8a0022_c0031","source_rev":1,"text":"医生 求你快来救治我","status":"approved"}
-{"cue_id":"music_4a8a0022_c0032","source_rev":1,"text":"快去找节拍医生诊治","status":"approved"}
+{"cue_id":"music_4a8a0022_c0028","source_rev":2,"text":"我实在不知道 不知道","status":"approved"}
+{"cue_id":"music_4a8a0022_c0055","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0056","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0057","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0058","source_rev":1,"text":"节拍医生。","status":"approved"}
+{"cue_id":"music_4a8a0022_c0059","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0060","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0061","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0062","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0063","source_rev":1,"text":"节拍医生。","status":"approved"}
+{"cue_id":"music_4a8a0022_c0064","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0065","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0066","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0067","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0068","source_rev":1,"text":"节拍医生。","status":"approved"}
+{"cue_id":"music_4a8a0022_c0069","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0070","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0071","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0072","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0073","source_rev":1,"text":"节拍医生。","status":"approved"}
+{"cue_id":"music_4a8a0022_c0074","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0031","source_rev":2,"text":"医生 求你快来救治我","status":"approved"}
+{"cue_id":"music_4a8a0022_c0075","source_rev":1,"text":"你得帮帮我","status":"approved"}
+{"cue_id":"music_4a8a0022_c0076","source_rev":1,"text":"你得帮帮我","status":"approved"}
+{"cue_id":"music_4a8a0022_c0077","source_rev":1,"text":"如果你的双脚怎么也停不下来","status":"approved"}
+{"cue_id":"music_4a8a0022_c0032","source_rev":2,"text":"快去找节拍医生诊治","status":"approved"}
+{"cue_id":"music_4a8a0022_c0078","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0079","source_rev":1,"text":"医生 求你快来救治我","status":"approved"}
+{"cue_id":"music_4a8a0022_c0080","source_rev":1,"text":"你得帮帮我","status":"approved"}
+{"cue_id":"music_4a8a0022_c0081","source_rev":1,"text":"你得帮帮我","status":"approved"}
+{"cue_id":"music_4a8a0022_c0082","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0083","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0084","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0085","source_rev":1,"text":"医生","status":"approved"}
+{"cue_id":"music_4a8a0022_c0086","source_rev":1,"text":"节拍医生。","status":"approved"}
 {"cue_id":"music_4af87e5a_c0001","source_rev":1,"text":"我看见你正注视着我","status":"approved"}
 {"cue_id":"music_4af87e5a_c0002","source_rev":1,"text":"你眼神已透露心动痕迹","status":"approved"}
 {"cue_id":"music_4af87e5a_c0003","source_rev":1,"text":"多想让你靠近我的怀里","status":"approved"}
@@ -1284,28 +1336,70 @@
 {"cue_id":"music_9dd059c2_c0032","source_rev":1,"text":"还一心想着亲热","status":"approved"}
 {"cue_id":"music_9dd059c2_c0033","source_rev":1,"text":"不，别醉醺醺地回家","status":"approved"}
 {"cue_id":"music_9dd059c2_c0034","source_rev":1,"text":"还一心想着亲热……","status":"approved"}
-{"cue_id":"music_a60da86b_c0001","source_rev":1,"text":"你尽可以想象","status":"approved"}
+{"cue_id":"music_a60da86b_c0023","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0024","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0025","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0026","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0027","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0028","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0029","source_rev":1,"text":"就是 DARE","status":"approved"}
+{"cue_id":"music_a60da86b_c0030","source_rev":1,"text":"就是 DARE","status":"approved"}
+{"cue_id":"music_a60da86b_c0031","source_rev":1,"text":"你得把它按在自己身上","status":"approved"}
+{"cue_id":"music_a60da86b_c0001","source_rev":2,"text":"你刚刚才想到","status":"approved"}
 {"cue_id":"music_a60da86b_c0002","source_rev":1,"text":"这就是你做的事，宝贝","status":"approved"}
+{"cue_id":"music_a60da86b_c0032","source_rev":1,"text":"撑住，敢不敢","status":"approved"}
 {"cue_id":"music_a60da86b_c0003","source_rev":1,"text":"一起跳起来，动起来","status":"approved"}
 {"cue_id":"music_a60da86b_c0004","source_rev":1,"text":"来回跳动","status":"approved"}
+{"cue_id":"music_a60da86b_c0033","source_rev":1,"text":"感觉就像你亲身经历过，自己体会吧","status":"approved"}
 {"cue_id":"music_a60da86b_c0005","source_rev":1,"text":"从未造成伤害","status":"approved"}
 {"cue_id":"music_a60da86b_c0006","source_rev":1,"text":"从未造成伤害","status":"approved"}
+{"cue_id":"music_a60da86b_c0034","source_rev":1,"text":"就是 DARE","status":"approved"}
+{"cue_id":"music_a60da86b_c0035","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0036","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0037","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0038","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0039","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0040","source_rev":1,"text":"就是 DARE","status":"approved"}
+{"cue_id":"music_a60da86b_c0041","source_rev":1,"text":"就是 DARE","status":"approved"}
 {"cue_id":"music_a60da86b_c0007","source_rev":1,"text":"你得把它按在自己身上","status":"approved"}
-{"cue_id":"music_a60da86b_c0008","source_rev":1,"text":"你尽可以想象","status":"approved"}
+{"cue_id":"music_a60da86b_c0008","source_rev":2,"text":"你刚刚才想到","status":"approved"}
 {"cue_id":"music_a60da86b_c0009","source_rev":1,"text":"这就是你做的事，宝贝","status":"approved"}
+{"cue_id":"music_a60da86b_c0042","source_rev":1,"text":"撑住，敢不敢","status":"approved"}
+{"cue_id":"music_a60da86b_c0043","source_rev":1,"text":"一起跳起来，动起来","status":"approved"}
 {"cue_id":"music_a60da86b_c0010","source_rev":1,"text":"来回跳动","status":"approved"}
+{"cue_id":"music_a60da86b_c0044","source_rev":1,"text":"感觉就像你亲身经历过，自己体会吧","status":"approved"}
 {"cue_id":"music_a60da86b_c0011","source_rev":1,"text":"从未造成伤害","status":"approved"}
 {"cue_id":"music_a60da86b_c0012","source_rev":1,"text":"从未造成伤害","status":"approved"}
+{"cue_id":"music_a60da86b_c0045","source_rev":1,"text":"就是 DARE","status":"approved"}
+{"cue_id":"music_a60da86b_c0046","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0047","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0048","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0049","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0050","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0051","source_rev":1,"text":"就是 DARE","status":"approved"}
 {"cue_id":"music_a60da86b_c0013","source_rev":1,"text":"从未造成伤害","status":"approved"}
 {"cue_id":"music_a60da86b_c0014","source_rev":1,"text":"从未造成伤害","status":"approved"}
-{"cue_id":"music_a60da86b_c0015","source_rev":1,"text":"你尽可以想象","status":"approved"}
+{"cue_id":"music_a60da86b_c0052","source_rev":1,"text":"就是 DARE","status":"approved"}
+{"cue_id":"music_a60da86b_c0053","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0054","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0055","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0056","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0057","source_rev":1,"text":"它要来了","status":"approved"}
+{"cue_id":"music_a60da86b_c0058","source_rev":1,"text":"就是 DARE","status":"approved"}
+{"cue_id":"music_a60da86b_c0059","source_rev":1,"text":"你得把它按在自己身上","status":"approved"}
+{"cue_id":"music_a60da86b_c0015","source_rev":2,"text":"你刚刚才想到","status":"approved"}
 {"cue_id":"music_a60da86b_c0016","source_rev":1,"text":"这就是你做的事，宝贝","status":"approved"}
+{"cue_id":"music_a60da86b_c0060","source_rev":1,"text":"撑住，敢不敢","status":"approved"}
+{"cue_id":"music_a60da86b_c0061","source_rev":1,"text":"一起跳起来，动起来","status":"approved"}
 {"cue_id":"music_a60da86b_c0017","source_rev":1,"text":"来回跳动","status":"approved"}
-{"cue_id":"music_a60da86b_c0018","source_rev":1,"text":"……就像你亲自在那儿。","status":"approved"}
-{"cue_id":"music_a60da86b_c0019","source_rev":1,"text":"想办法搞定。","status":"approved"}
+{"cue_id":"music_a60da86b_c0018","source_rev":2,"text":"感觉就像你亲身经历过，自己体会吧","status":"approved"}
+{"cue_id":"music_a60da86b_c0062","source_rev":1,"text":"你得把它按在自己身上","status":"approved"}
+{"cue_id":"music_a60da86b_c0063","source_rev":1,"text":"你刚刚才想到","status":"approved"}
 {"cue_id":"music_a60da86b_c0020","source_rev":1,"text":"这就是你做的事，宝贝","status":"approved"}
+{"cue_id":"music_a60da86b_c0064","source_rev":1,"text":"撑住，敢不敢","status":"approved"}
 {"cue_id":"music_a60da86b_c0021","source_rev":1,"text":"一起跳起来，动起来","status":"approved"}
 {"cue_id":"music_a60da86b_c0022","source_rev":1,"text":"来回跳动","status":"approved"}
+{"cue_id":"music_a60da86b_c0065","source_rev":1,"text":"感觉就像你亲身经历过，自己体会吧","status":"approved"}
 {"cue_id":"music_ad16ee6c_c0001","source_rev":1,"text":"过来看看窗外","status":"approved"}
 {"cue_id":"music_ad16ee6c_c0002","source_rev":1,"text":"崎岖的路，银色的云。","status":"approved"}
 {"cue_id":"music_ad16ee6c_c0003","source_rev":1,"text":"你为什么会疑惑？","status":"approved"}
