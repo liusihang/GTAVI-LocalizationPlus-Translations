@@ -11,7 +11,7 @@
 {"cue_id":"music_19b5fc7f_c0011","source_rev":1,"text":"为下一首转起来。因为这拍子太野了。","status":"approved"}
 {"cue_id":"music_19b5fc7f_c0012","source_rev":1,"text":"说真的，这感觉更深了。","status":"approved"}
 {"cue_id":"music_19b5fc7f_c0013","source_rev":1,"text":"感受这氛围和神韵，看哥们按下按钮。","status":"approved"}
-{"cue_id":"music_19b5fc7f_c0014","source_rev":1,"text":"不断学着新东西，向兄弟 Hucca 致意。","status":"approved"}
+{"cue_id":"music_19b5fc7f_c0014","source_rev":1,"text":"不断学着新东西，向兄弟 胡卡 致意。","status":"approved"}
 {"cue_id":"music_19b5fc7f_c0015","source_rev":1,"text":"一直在场。","status":"approved"}
 {"cue_id":"music_19b5fc7f_c0016","source_rev":1,"text":"年轻在学习。最好的那些更上层。","status":"approved"}
 {"cue_id":"music_19b5fc7f_c0017","source_rev":1,"text":"哟。","status":"approved"}
@@ -134,7 +134,7 @@
 {"cue_id":"music_29fecb09_c0023","source_rev":1,"text":"杰西卡，我们有件事要解决","status":"approved"}
 {"cue_id":"music_29fecb09_c0024","source_rev":1,"text":"别在我面前装腼腆","status":"approved"}
 {"cue_id":"music_29fecb09_c0025","source_rev":1,"text":"我们很清楚你那一套","status":"approved"}
-{"cue_id":"music_29fecb09_c0050","source_rev":1,"text":"J Balvin 出场","status":"approved"}
+{"cue_id":"music_29fecb09_c0050","source_rev":1,"text":"巴尔文 出场","status":"approved"}
 {"cue_id":"music_29fecb09_c0026","source_rev":1,"text":"杰西卡 杰西卡 杰西卡 呃呃","status":"approved"}
 {"cue_id":"music_29fecb09_c0051","source_rev":1,"text":"哦啦啦，你让我神魂颠倒，天哪","status":"approved"}
 {"cue_id":"music_29fecb09_c0052","source_rev":1,"text":"杰西卡 杰西卡 杰西卡 呃呃","status":"approved"}
@@ -289,14 +289,19 @@
 {"cue_id":"music_6df663dc_c0054","source_rev":1,"text":"什么也替代不了这些光阴","status":"approved"}
 {"cue_id":"music_6df663dc_c0055","source_rev":1,"text":"面对现实，否则你会浪费这些光阴","status":"approved"}
 {"cue_id":"music_6df663dc_c0056","source_rev":1,"text":"什么也替代不了这些光阴","status":"approved"}
-{"cue_id":"music_786a3346_c0001","source_rev":1,"text":"他永远、永远也征服不了。","status":"approved"}
-{"cue_id":"music_786a3346_c0002","source_rev":1,"text":"贾神是征服一切的犹大之狮。","status":"approved"}
+{"cue_id":"music_786a3346_c0001","source_rev":2,"text":"他们永远、永远征服不了贾神（贾-贾-贾……）","status":"approved"}
+{"cue_id":"music_786a3346_c0002","source_rev":2,"text":"贾神是得胜的犹大之狮","status":"approved"}
+{"cue_id":"music_786a3346_c0003","source_rev":1,"text":"他挣断锁链，让脏辫得自由","status":"approved"}
+{"cue_id":"music_786a3346_c0004","source_rev":1,"text":"他是征服者","status":"approved"}
+{"cue_id":"music_786a3346_c0005","source_rev":1,"text":"他是王","status":"approved"}
+{"cue_id":"music_786a3346_c0006","source_rev":1,"text":"赞美贾神（Yeah-hey）","status":"approved"}
+{"cue_id":"music_786a3346_c0007","source_rev":1,"text":"哇-哇-哇-哇-哈-哈","status":"approved"}
 {"cue_id":"music_c6ae1de2_c0001","source_rev":1,"text":"啊 啊 啊 啊 啊 啊 啊","status":"approved"}
 {"cue_id":"music_c6ae1de2_c0002","source_rev":1,"text":"我就想好好疯一把","status":"approved"}
 {"cue_id":"music_c6ae1de2_c0003","source_rev":1,"text":"身姿，耶（尽情舞动）","status":"approved"}
 {"cue_id":"music_c6ae1de2_c0004","source_rev":1,"text":"靠，靠","status":"approved"}
 {"cue_id":"music_c6ae1de2_c0005","source_rev":1,"text":"（MC，再做一首金曲）喔","status":"approved"}
-{"cue_id":"music_c6ae1de2_c0006","source_rev":1,"text":"这不是你想要的（Project，Project X）／这不是你想要的","status":"approved"}
+{"cue_id":"music_c6ae1de2_c0006","source_rev":1,"text":"这不是你想要的（计划，《X计划》）／这不是你想要的","status":"approved"}
 {"cue_id":"music_c6ae1de2_c0007","source_rev":1,"text":"这不是你想要的——","status":"approved"}
 {"cue_id":"music_c6ae1de2_c0008","source_rev":1,"text":"哈，1600街区，我就想好好疯一把（尽情舞动）","status":"approved"}
 {"cue_id":"music_c6ae1de2_c0009","source_rev":1,"text":"我就是想","status":"approved"}
@@ -311,7 +316,7 @@
 {"cue_id":"music_c6ae1de2_c0018","source_rev":1,"text":"靠","status":"approved"}
 {"cue_id":"music_c6ae1de2_c0019","source_rev":1,"text":"靠（一、二、三、四，伸出五指）","status":"approved"}
 {"cue_id":"music_c6ae1de2_c0020","source_rev":1,"text":"（MC，再做一首金曲）喔","status":"approved"}
-{"cue_id":"music_c6ae1de2_c0021","source_rev":1,"text":"这不是你想要的（Project，Project X）","status":"approved"}
+{"cue_id":"music_c6ae1de2_c0021","source_rev":1,"text":"这不是你想要的（计划，《X计划》）","status":"approved"}
 {"cue_id":"music_c6ae1de2_c0022","source_rev":1,"text":"这不是你想要的——","status":"approved"}
 {"cue_id":"music_c6ae1de2_c0023","source_rev":1,"text":"这不是你想要的——","status":"approved"}
 {"cue_id":"music_c6ae1de2_c0024","source_rev":1,"text":"吧、吧、吧、吧（下去，下去）","status":"approved"}
@@ -380,9 +385,9 @@
 {"cue_id":"music_e62901c4_c0003","source_rev":1,"text":"杰基要当橄榄球明星","status":"approved"}
 {"cue_id":"music_e62901c4_c0004","source_rev":1,"text":"黛安坐在杰基汽车后座，像位初出茅庐的名媛","status":"approved"}
 {"cue_id":"music_e62901c4_c0005","source_rev":1,"text":"吮着辣肉酱热狗","status":"approved"}
-{"cue_id":"music_e62901c4_c0006","source_rev":1,"text":"Diane坐在Jackie的腿上","status":"approved"}
+{"cue_id":"music_e62901c4_c0006","source_rev":1,"text":"黛安坐在杰基的腿上","status":"approved"}
 {"cue_id":"music_e62901c4_c0007","source_rev":1,"text":"他把手放在她的膝盖之间","status":"approved"}
-{"cue_id":"music_e62901c4_c0008","source_rev":1,"text":"Jackie说，嘿，Diane","status":"approved"}
+{"cue_id":"music_e62901c4_c0008","source_rev":1,"text":"杰基说，嘿，黛安","status":"approved"}
 {"cue_id":"music_e62901c4_c0009","source_rev":1,"text":"让我们跑到一棵阴凉的树后面去吧","status":"approved"}
 {"cue_id":"music_e62901c4_c0010","source_rev":1,"text":"脱掉那双鲍比·布鲁克斯鞋","status":"approved"}
 {"cue_id":"music_e62901c4_c0011","source_rev":1,"text":"让我做我想做的事","status":"approved"}

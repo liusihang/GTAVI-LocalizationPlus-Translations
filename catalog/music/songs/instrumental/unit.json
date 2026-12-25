@@ -3,5 +3,7 @@
   "unit_id": "music/songs/instrumental",
   "title": "Instrumental notices",
   "source_language": "und",
-  "retired_ids": []
+  "retired_ids": [
+    "music_c9ee0656_instrumental_0001"
+  ]
 }
