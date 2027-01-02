@@ -1,10 +1,13 @@
 {"cue_id":"music_1372fbca_c0001","source_rev":1,"text":"B","status":"approved"}
 {"cue_id":"music_1372fbca_c0002","source_rev":1,"text":"M-G，这是 五兰。","status":"approved"}
 {"cue_id":"music_1372fbca_c0003","source_rev":1,"text":"托尼·米克斯来了。","status":"approved"}
-{"cue_id":"music_1372fbca_c0004","source_rev":1,"text":"海地出品。他们可还没准备好。","status":"approved"}
-{"cue_id":"music_1372fbca_c0005","source_rev":1,"text":"他们没弄明白。懂了吗？","status":"approved"}
+{"cue_id":"music_1372fbca_c0004","source_rev":2,"text":"海地出品。","status":"approved"}
+{"cue_id":"music_1372fbca_c0046","source_rev":1,"text":"他们可还没准备好。","status":"approved"}
+{"cue_id":"music_1372fbca_c0005","source_rev":2,"text":"他们没弄明白。","status":"approved"}
+{"cue_id":"music_1372fbca_c0047","source_rev":1,"text":"懂了吗？","status":"approved"}
 {"cue_id":"music_1372fbca_c0006","source_rev":1,"text":"妈的，兄弟。","status":"approved"}
-{"cue_id":"music_1372fbca_c0007","source_rev":1,"text":"我知道自己没醉，听我说。","status":"approved"}
+{"cue_id":"music_1372fbca_c0007","source_rev":2,"text":"我知道自己","status":"approved"}
+{"cue_id":"music_1372fbca_c0048","source_rev":1,"text":"没醉，听我说。","status":"approved"}
 {"cue_id":"music_1372fbca_c0008","source_rev":1,"text":"你。","status":"approved"}
 {"cue_id":"music_1372fbca_c0009","source_rev":1,"text":"我不想显得无礼。","status":"approved"}
 {"cue_id":"music_1372fbca_c0010","source_rev":1,"text":"我要和你约会……","status":"approved"}
@@ -18,8 +21,10 @@
 {"cue_id":"music_1372fbca_c0018","source_rev":1,"text":"托尼·米克斯，五兰，开始吧。","status":"approved"}
 {"cue_id":"music_1372fbca_c0019","source_rev":1,"text":"准备好了吗？","status":"approved"}
 {"cue_id":"music_1372fbca_c0020","source_rev":1,"text":"我要给她来一段独家扭臀热舞。","status":"approved"}
-{"cue_id":"music_1372fbca_c0021","source_rev":1,"text":"准备好了吗，宝贝？跳完你就想嫁给我了。","status":"approved"}
-{"cue_id":"music_1372fbca_c0022","source_rev":1,"text":"开始吧！第一节！","status":"approved"}
+{"cue_id":"music_1372fbca_c0021","source_rev":2,"text":"准备好了吗，宝贝？","status":"approved"}
+{"cue_id":"music_1372fbca_c0049","source_rev":1,"text":"跳完你就想嫁给我了。","status":"approved"}
+{"cue_id":"music_1372fbca_c0022","source_rev":2,"text":"开始吧！","status":"approved"}
+{"cue_id":"music_1372fbca_c0050","source_rev":1,"text":"第一节！","status":"approved"}
 {"cue_id":"music_1372fbca_c0023","source_rev":1,"text":"汉迪，托尼，看啊，看啊，看啊。","status":"approved"}
 {"cue_id":"music_1372fbca_c0024","source_rev":1,"text":"BMD 的 DJ 们，来吧！","status":"approved"}
 {"cue_id":"music_1372fbca_c0025","source_rev":1,"text":"姑娘，让我在舞池里和你做爱。","status":"approved"}
@@ -29,7 +34,8 @@
 {"cue_id":"music_1372fbca_c0029","source_rev":1,"text":"亲爱的，站到我面前。","status":"approved"}
 {"cue_id":"music_1372fbca_c0030","source_rev":1,"text":"亲爱的……","status":"approved"}
 {"cue_id":"music_1372fbca_c0031","source_rev":1,"text":"跟我的小家伙打个招呼吧！","status":"approved"}
-{"cue_id":"music_1372fbca_c0032","source_rev":1,"text":"让康帕音乐继续。托尼像是要去哪儿似的。","status":"approved"}
+{"cue_id":"music_1372fbca_c0032","source_rev":2,"text":"让康帕音乐继续。","status":"approved"}
+{"cue_id":"music_1372fbca_c0051","source_rev":1,"text":"托尼像是要去哪儿似的。","status":"approved"}
 {"cue_id":"music_1372fbca_c0033","source_rev":1,"text":"特别认真。","status":"approved"}
 {"cue_id":"music_1372fbca_c0034","source_rev":2,"text":"嘿，嘿，嘿！","status":"approved"}
 {"cue_id":"music_1372fbca_c0035","source_rev":1,"text":"亲爱的，站到我面前。","status":"approved"}
@@ -54,7 +60,8 @@
 {"cue_id":"music_30dd1e73_c0009","source_rev":1,"text":"这就是我本该说的话","status":"approved"}
 {"cue_id":"music_30dd1e73_c0010","source_rev":1,"text":"我要亲吻新娘 耶！","status":"approved"}
 {"cue_id":"music_30dd1e73_c0011","source_rev":1,"text":"我要亲吻新娘 耶！","status":"approved"}
-{"cue_id":"music_30dd1e73_c0012","source_rev":1,"text":"在他出现之前 她早属于我","status":"approved"}
+{"cue_id":"music_30dd1e73_c0012","source_rev":2,"text":"在他出现之前","status":"approved"}
+{"cue_id":"music_30dd1e73_c0037","source_rev":1,"text":"她早属于我","status":"approved"}
 {"cue_id":"music_30dd1e73_c0013","source_rev":1,"text":"别说\"我愿意\" 快说\"再见吧\"","status":"approved"}
 {"cue_id":"music_30dd1e73_c0014","source_rev":1,"text":"我要亲吻新娘 耶！","status":"approved"}
 {"cue_id":"music_30dd1e73_c0015","source_rev":1,"text":"面纱之下我看见泪滴","status":"approved"}
@@ -68,22 +75,26 @@
 {"cue_id":"music_30dd1e73_c0023","source_rev":1,"text":"最终只化作心底暗流","status":"approved"}
 {"cue_id":"music_30dd1e73_c0024","source_rev":1,"text":"我要亲吻新娘 耶！","status":"approved"}
 {"cue_id":"music_30dd1e73_c0025","source_rev":1,"text":"我要亲吻新娘 耶！","status":"approved"}
-{"cue_id":"music_30dd1e73_c0026","source_rev":1,"text":"在他出现之前 她早属于我","status":"approved"}
+{"cue_id":"music_30dd1e73_c0026","source_rev":2,"text":"在他出现之前","status":"approved"}
+{"cue_id":"music_30dd1e73_c0038","source_rev":1,"text":"她早属于我","status":"approved"}
 {"cue_id":"music_30dd1e73_c0027","source_rev":1,"text":"别说\"我愿意\" 快说\"再见吧\"","status":"approved"}
 {"cue_id":"music_30dd1e73_c0028","source_rev":1,"text":"我要亲吻新娘 耶！","status":"approved"}
 {"cue_id":"music_30dd1e73_c0036","source_rev":1,"text":"纯音乐","status":"approved"}
 {"cue_id":"music_30dd1e73_c0034","source_rev":1,"text":"我要亲吻新娘 耶！","status":"approved"}
 {"cue_id":"music_30dd1e73_c0035","source_rev":1,"text":"我要亲吻新娘 耶！","status":"approved"}
-{"cue_id":"music_30dd1e73_c0029","source_rev":1,"text":"在他出现之前 她早属于我","status":"approved"}
+{"cue_id":"music_30dd1e73_c0029","source_rev":2,"text":"在他出现之前","status":"approved"}
+{"cue_id":"music_30dd1e73_c0039","source_rev":1,"text":"她早属于我","status":"approved"}
 {"cue_id":"music_30dd1e73_c0030","source_rev":1,"text":"别说“我愿意”。","status":"approved"}
 {"cue_id":"music_30dd1e73_c0031","source_rev":1,"text":"我要亲吻新娘 耶！","status":"approved"}
 {"cue_id":"music_30dd1e73_c0032","source_rev":1,"text":"我要亲吻新娘 耶！","status":"approved"}
 {"cue_id":"music_30dd1e73_c0033","source_rev":1,"text":"我想吻新娘。","status":"approved"}
 {"cue_id":"music_3ea777c5_c0001","source_rev":3,"text":"原唱：金·帕斯","status":"approved"}
-{"cue_id":"music_3ea777c5_c0003","source_rev":2,"text":"这就是我们玩拉加纳巴尔的方式，玩拉加纳巴尔","status":"approved"}
+{"cue_id":"music_3ea777c5_c0003","source_rev":3,"text":"这就是我们玩拉加纳巴尔的方式，玩拉","status":"approved"}
+{"cue_id":"music_3ea777c5_c0081","source_rev":1,"text":"加纳巴尔","status":"approved"}
 {"cue_id":"music_3ea777c5_c0004","source_rev":2,"text":"吹吧，吹吧，对着风声尽情吹奏","status":"approved"}
 {"cue_id":"music_3ea777c5_c0005","source_rev":2,"text":"这就是我们玩拉加纳巴尔的方式，咚咚作响","status":"approved"}
-{"cue_id":"music_3ea777c5_c0006","source_rev":2,"text":"哦哟，哦哟，哦哟，哦哟，哎","status":"approved"}
+{"cue_id":"music_3ea777c5_c0006","source_rev":3,"text":"哦哟，哦哟，","status":"approved"}
+{"cue_id":"music_3ea777c5_c0082","source_rev":1,"text":"哦哟，哦哟，哎","status":"approved"}
 {"cue_id":"music_3ea777c5_c0007","source_rev":2,"text":"噢耶，我也要去参加狂欢节","status":"approved"}
 {"cue_id":"music_3ea777c5_c0008","source_rev":2,"text":"噢耶，让我也加入狂欢节的行列","status":"approved"}
 {"cue_id":"music_3ea777c5_c0009","source_rev":2,"text":"狂欢节，狂欢节，历史由我来书写","status":"approved"}
@@ -101,11 +112,16 @@
 {"cue_id":"music_3ea777c5_c0021","source_rev":2,"text":"所有家伙都他妈的欲罢不能，欲罢不能","status":"approved"}
 {"cue_id":"music_3ea777c5_c0022","source_rev":2,"text":"呼隆，呼隆，快跟着节奏摇摆","status":"approved"}
 {"cue_id":"music_3ea777c5_c0023","source_rev":2,"text":"呼隆，呼隆，快跟着节奏舞动","status":"approved"}
-{"cue_id":"music_3ea777c5_c0024","source_rev":2,"text":"布啦，布啦，叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽","status":"approved"}
-{"cue_id":"music_3ea777c5_c0025","source_rev":2,"text":"叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽","status":"approved"}
-{"cue_id":"music_3ea777c5_c0026","source_rev":2,"text":"叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽","status":"approved"}
-{"cue_id":"music_3ea777c5_c0027","source_rev":2,"text":"叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽","status":"approved"}
-{"cue_id":"music_3ea777c5_c0028","source_rev":2,"text":"叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽","status":"approved"}
+{"cue_id":"music_3ea777c5_c0024","source_rev":3,"text":"布啦，布啦，叽叽叽叽叽叽叽叽叽叽叽叽","status":"approved"}
+{"cue_id":"music_3ea777c5_c0083","source_rev":1,"text":"叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽","status":"approved"}
+{"cue_id":"music_3ea777c5_c0025","source_rev":3,"text":"叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽","status":"approved"}
+{"cue_id":"music_3ea777c5_c0084","source_rev":1,"text":"叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽","status":"approved"}
+{"cue_id":"music_3ea777c5_c0026","source_rev":3,"text":"叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽","status":"approved"}
+{"cue_id":"music_3ea777c5_c0085","source_rev":1,"text":"叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽","status":"approved"}
+{"cue_id":"music_3ea777c5_c0027","source_rev":3,"text":"叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽","status":"approved"}
+{"cue_id":"music_3ea777c5_c0086","source_rev":1,"text":"叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽","status":"approved"}
+{"cue_id":"music_3ea777c5_c0028","source_rev":3,"text":"叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽","status":"approved"}
+{"cue_id":"music_3ea777c5_c0087","source_rev":1,"text":"叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽叽","status":"approved"}
 {"cue_id":"music_3ea777c5_c0068","source_rev":1,"text":"[纯音乐]","status":"approved"}
 {"cue_id":"music_3ea777c5_c0029","source_rev":2,"text":"音乐","status":"approved"}
 {"cue_id":"music_3ea777c5_c0030","source_rev":2,"text":"哦，往左转，往左转，诶，诶","status":"approved"}
@@ -135,35 +151,42 @@
 {"cue_id":"music_3ea777c5_c0076","source_rev":1,"text":"玛曼 乌佐，玛曼 乌佐","status":"approved"}
 {"cue_id":"music_3ea777c5_c0077","source_rev":1,"text":"玛曼 乌佐，玛曼 乌佐","status":"approved"}
 {"cue_id":"music_3ea777c5_c0078","source_rev":1,"text":"玛曼 乌佐，玛曼 乌佐","status":"approved"}
-{"cue_id":"music_3ea777c5_c0047","source_rev":2,"text":"玛曼 乌佐，玛曼 乌佐，","status":"approved"}
+{"cue_id":"music_3ea777c5_c0088","source_rev":1,"text":"玛曼 乌佐，玛曼 乌佐，","status":"approved"}
 {"cue_id":"music_3ea777c5_c0048","source_rev":2,"text":"玛曼 乌佐，玛曼 乌佐","status":"approved"}
 {"cue_id":"music_3ea777c5_c0049","source_rev":2,"text":"梅苏德耶，梅苏德耶，梅苏德耶，梅苏德耶","status":"approved"}
-{"cue_id":"music_3ea777c5_c0050","source_rev":2,"text":"哦","status":"approved"}
-{"cue_id":"music_3ea777c5_c0079","source_rev":1,"text":"德梅蒂奥啊宝贝儿","status":"approved"}
-{"cue_id":"music_3ea777c5_c0053","source_rev":2,"text":"库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库","status":"approved"}
-{"cue_id":"music_3ea777c5_c0054","source_rev":2,"text":"库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库","status":"approved"}
-{"cue_id":"music_3ea777c5_c0055","source_rev":2,"text":"库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库","status":"approved"}
-{"cue_id":"music_3ea777c5_c0056","source_rev":2,"text":"库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库","status":"approved"}
-{"cue_id":"music_3ea777c5_c0057","source_rev":2,"text":"库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库","status":"approved"}
-{"cue_id":"music_3ea777c5_c0058","source_rev":2,"text":"库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库","status":"approved"}
-{"cue_id":"music_3ea777c5_c0059","source_rev":2,"text":"库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库","status":"approved"}
-{"cue_id":"music_3ea777c5_c0060","source_rev":2,"text":"库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库库","status":"approved"}
-{"cue_id":"music_3ea777c5_c0061","source_rev":2,"text":"梅兰，","status":"approved"}
-{"cue_id":"music_3ea777c5_c0062","source_rev":2,"text":"梅兰，","status":"approved"}
-{"cue_id":"music_3ea777c5_c0063","source_rev":2,"text":"梅兰，梅兰","status":"approved"}
+{"cue_id":"music_3ea777c5_c0079","source_rev":2,"text":"哦德梅蒂奥啊宝贝儿","status":"approved"}
+{"cue_id":"music_3ea777c5_c0053","source_rev":3,"text":"库库库库库库库库库库库库库库库库库库库库","status":"approved"}
+{"cue_id":"music_3ea777c5_c0089","source_rev":1,"text":"库库库库库库库库……","status":"approved"}
+{"cue_id":"music_3ea777c5_c0054","source_rev":3,"text":"库库库库库库库库库库库库库库库库库库库库库库","status":"approved"}
+{"cue_id":"music_3ea777c5_c0090","source_rev":1,"text":"库库库库库库库库……","status":"approved"}
+{"cue_id":"music_3ea777c5_c0055","source_rev":3,"text":"库库库库库库库库库库库库库库库库库库库库库库","status":"approved"}
+{"cue_id":"music_3ea777c5_c0091","source_rev":1,"text":"库库库库库库库库……","status":"approved"}
+{"cue_id":"music_3ea777c5_c0056","source_rev":3,"text":"库库库库库库库库库库库库库库库库库库库库库库","status":"approved"}
+{"cue_id":"music_3ea777c5_c0092","source_rev":1,"text":"库库库库库库库库……","status":"approved"}
+{"cue_id":"music_3ea777c5_c0057","source_rev":3,"text":"库库库库库库库库库库库库库库库库库库库库库库","status":"approved"}
+{"cue_id":"music_3ea777c5_c0093","source_rev":1,"text":"库库库库库库库库……","status":"approved"}
+{"cue_id":"music_3ea777c5_c0058","source_rev":3,"text":"库库库库库库库库库库库库库库库库库库库库库库","status":"approved"}
+{"cue_id":"music_3ea777c5_c0094","source_rev":1,"text":"库库库库库库库库……","status":"approved"}
+{"cue_id":"music_3ea777c5_c0059","source_rev":3,"text":"库库库库库库库库库库库库库库库库库库库库库库","status":"approved"}
+{"cue_id":"music_3ea777c5_c0095","source_rev":1,"text":"库库库库库库库库……","status":"approved"}
+{"cue_id":"music_3ea777c5_c0060","source_rev":3,"text":"库库库库库库库库库库库库库库库库库库库库库库","status":"approved"}
+{"cue_id":"music_3ea777c5_c0096","source_rev":1,"text":"库库库库库库库库……","status":"approved"}
+{"cue_id":"music_3ea777c5_c0063","source_rev":3,"text":"梅兰，梅兰，梅兰，梅兰","status":"approved"}
 {"cue_id":"music_3ea777c5_c0064","source_rev":2,"text":"特雷米斯阿莱姆","status":"approved"}
 {"cue_id":"music_3ea777c5_c0080","source_rev":1,"text":"[纯音乐]","status":"approved"}
-{"cue_id":"music_3ea777c5_c0065","source_rev":2,"text":"我弄上了","status":"approved"}
-{"cue_id":"music_3ea777c5_c0066","source_rev":2,"text":"嗯呔","status":"approved"}
+{"cue_id":"music_3ea777c5_c0066","source_rev":3,"text":"我弄上了嗯呔","status":"approved"}
 {"cue_id":"music_3ea777c5_c0067","source_rev":2,"text":"唷，唷，唷，唷，唷，唷。","status":"approved"}
 {"cue_id":"music_3ee071c2_c0030","source_rev":1,"text":"[纯音乐]","status":"approved"}
-{"cue_id":"music_3ee071c2_c0001","source_rev":2,"text":"噢、噢、噢。来跳吧，来跳吧。","status":"approved"}
+{"cue_id":"music_3ee071c2_c0031","source_rev":1,"text":"噢、噢、噢。","status":"approved"}
+{"cue_id":"music_3ee071c2_c0001","source_rev":3,"text":"来跳吧，来跳吧。","status":"approved"}
 {"cue_id":"music_3ee071c2_c0002","source_rev":1,"text":"接着跳。","status":"approved"}
-{"cue_id":"music_3ee071c2_c0003","source_rev":1,"text":"噢、噢、噢。来跳吧，来跳吧。","status":"approved"}
+{"cue_id":"music_3ee071c2_c0032","source_rev":1,"text":"噢、噢、噢。","status":"approved"}
+{"cue_id":"music_3ee071c2_c0003","source_rev":2,"text":"来跳吧，来跳吧。","status":"approved"}
 {"cue_id":"music_3ee071c2_c0004","source_rev":1,"text":"接着跳。","status":"approved"}
 {"cue_id":"music_3ee071c2_c0015","source_rev":1,"text":"噢-噢，噢-噢，噢-噢","status":"approved"}
 {"cue_id":"music_3ee071c2_c0016","source_rev":1,"text":"噢-噢，噢-噢，噢-噢","status":"approved"}
-{"cue_id":"music_3ee071c2_c0017","source_rev":1,"text":"啪，啪-啪，啪-啪-啪，啪-啪","status":"approved"}
+{"cue_id":"music_3ee071c2_c0033","source_rev":1,"text":"啪，啪-啪，","status":"approved"}
+{"cue_id":"music_3ee071c2_c0017","source_rev":2,"text":"啪-啪-啪，啪-啪","status":"approved"}
 {"cue_id":"music_3ee071c2_c0018","source_rev":1,"text":"啪，啪-啪，啪-啪-啪，啪-啪","status":"approved"}
 {"cue_id":"music_3ee071c2_c0005","source_rev":1,"text":"跳起来，摇起来，尽情享受这份快乐。","status":"approved"}
 {"cue_id":"music_3ee071c2_c0006","source_rev":1,"text":"跳起来，摇起来，尽情享受这份快乐。","status":"approved"}
@@ -178,7 +201,8 @@
 {"cue_id":"music_3ee071c2_c0010","source_rev":1,"text":"呼，来跳吧，来跳吧，接着跳！","status":"approved"}
 {"cue_id":"music_3ee071c2_c0024","source_rev":1,"text":"噢-噢，噢-噢，噢-噢","status":"approved"}
 {"cue_id":"music_3ee071c2_c0025","source_rev":1,"text":"噢-噢，噢-噢，噢-噢","status":"approved"}
-{"cue_id":"music_3ee071c2_c0026","source_rev":1,"text":"啪，啪-啪，啪-啪-啪，啪-啪","status":"approved"}
+{"cue_id":"music_3ee071c2_c0034","source_rev":1,"text":"啪，啪-啪，","status":"approved"}
+{"cue_id":"music_3ee071c2_c0026","source_rev":2,"text":"啪-啪-啪，啪-啪","status":"approved"}
 {"cue_id":"music_3ee071c2_c0027","source_rev":1,"text":"啪，啪-啪，啪-啪-啪，啪-啪","status":"approved"}
 {"cue_id":"music_3ee071c2_c0011","source_rev":1,"text":"跳起来，摇起来，尽情享受这份快乐。","status":"approved"}
 {"cue_id":"music_3ee071c2_c0012","source_rev":1,"text":"跳起来，摇起来，尽情享受这份快乐。","status":"approved"}
@@ -220,8 +244,7 @@
 {"cue_id":"music_6b616d69_c0053","source_rev":1,"text":"但我依然能震撼你","status":"approved"}
 {"cue_id":"music_6b616d69_c0054","source_rev":1,"text":"我，我，我","status":"approved"}
 {"cue_id":"music_6b616d69_c0055","source_rev":1,"text":"别跟在后面","status":"approved"}
-{"cue_id":"music_6b616d69_c0056","source_rev":1,"text":"就把我丢在外面吧","status":"approved"}
-{"cue_id":"music_6b616d69_c0057","source_rev":1,"text":"我，我，我","status":"approved"}
+{"cue_id":"music_6b616d69_c0056","source_rev":2,"text":"就把我丢在外面吧我，我，我","status":"approved"}
 {"cue_id":"music_89cfc992_c0001","source_rev":1,"text":"国家","status":"approved"}
 {"cue_id":"music_89cfc992_c0002","source_rev":1,"text":"加纳给你们","status":"approved"}
 {"cue_id":"music_89cfc992_c0003","source_rev":1,"text":"国家","status":"approved"}
@@ -310,11 +333,12 @@
 {"cue_id":"music_b46d00eb_c0002","source_rev":2,"text":"恰库恰","status":"approved"}
 {"cue_id":"music_b46d00eb_c0003","source_rev":2,"text":"快把担架抬来，","status":"approved"}
 {"cue_id":"music_b46d00eb_c0004","source_rev":2,"text":"我实在撑不住了。","status":"approved"}
-{"cue_id":"music_b46d00eb_c0005","source_rev":2,"text":"玛丽埃琳娜这姑娘，一个眼神，一声","status":"approved"}
-{"cue_id":"music_b46d00eb_c0006","source_rev":2,"text":"娇笑，就让我直冒汗","status":"approved"}
+{"cue_id":"music_b46d00eb_c0005","source_rev":3,"text":"玛丽埃琳娜这姑娘，一个眼神，","status":"approved"}
+{"cue_id":"music_b46d00eb_c0006","source_rev":3,"text":"一声娇笑，就让我直冒汗","status":"approved"}
 {"cue_id":"music_b46d00eb_c0007","source_rev":2,"text":"快把担架抬来，我实在撑不住了。","status":"approved"}
 {"cue_id":"music_b46d00eb_c0008","source_rev":2,"text":"快把担架抬来，我实在撑不住了。","status":"approved"}
-{"cue_id":"music_b46d00eb_c0009","source_rev":2,"text":"每次看她婀娜地走过，我那不争气的双腿就直打颤","status":"approved"}
+{"cue_id":"music_b46d00eb_c0009","source_rev":3,"text":"每次看她婀娜地走过，我那","status":"approved"}
+{"cue_id":"music_b46d00eb_c0046","source_rev":1,"text":"不争气的双腿就直打颤","status":"approved"}
 {"cue_id":"music_b46d00eb_c0011","source_rev":2,"text":"快把担架抬来，我实在撑不住了。","status":"approved"}
 {"cue_id":"music_b46d00eb_c0012","source_rev":2,"text":"快把担架抬来，我实在撑不住了。","status":"approved"}
 {"cue_id":"music_b46d00eb_c0013","source_rev":2,"text":"她那吉他般的曲线，迷得我喘不过气，老兄","status":"approved"}
@@ -328,27 +352,36 @@
 {"cue_id":"music_b46d00eb_c0020","source_rev":2,"text":"恰库恰 嘿 嘿 哈，库库恰库恰。","status":"approved"}
 {"cue_id":"music_b46d00eb_c0021","source_rev":2,"text":"恰库恰 嘿 嘿 哈，库库恰库恰。","status":"approved"}
 {"cue_id":"music_b46d00eb_c0022","source_rev":2,"text":"嘿，伙计，哎，兄弟，你瞧那边","status":"approved"}
-{"cue_id":"music_b46d00eb_c0023","source_rev":2,"text":"吼！！玛丽埃琳娜，吼！！玛丽埃琳娜。","status":"approved"}
-{"cue_id":"music_b46d00eb_c0024","source_rev":2,"text":"吼！玛丽埃琳娜，哎呀，惹得我血压飙升","status":"approved"}
-{"cue_id":"music_b46d00eb_c0025","source_rev":2,"text":"快叫那个帅哥来，哎！我的心跳得好厉害。","status":"approved"}
+{"cue_id":"music_b46d00eb_c0047","source_rev":1,"text":"吼！！","status":"approved"}
+{"cue_id":"music_b46d00eb_c0023","source_rev":3,"text":"玛丽埃琳娜，吼！！","status":"approved"}
+{"cue_id":"music_b46d00eb_c0048","source_rev":1,"text":"玛丽埃琳娜。","status":"approved"}
+{"cue_id":"music_b46d00eb_c0049","source_rev":1,"text":"吼！","status":"approved"}
+{"cue_id":"music_b46d00eb_c0050","source_rev":1,"text":"玛丽埃","status":"approved"}
+{"cue_id":"music_b46d00eb_c0024","source_rev":3,"text":"琳娜，哎呀，惹得我血压飙升","status":"approved"}
+{"cue_id":"music_b46d00eb_c0025","source_rev":3,"text":"快叫那个帅哥来，哎！","status":"approved"}
+{"cue_id":"music_b46d00eb_c0051","source_rev":1,"text":"我的心跳得好厉害。","status":"approved"}
 {"cue_id":"music_b46d00eb_c0026","source_rev":2,"text":"哎呀哎呀，瞧，我腿都软了","status":"approved"}
 {"cue_id":"music_b46d00eb_c0027","source_rev":2,"text":"喂玛丽埃琳娜，快把担架抬来，我撑不住了。","status":"approved"}
 {"cue_id":"music_b46d00eb_c0028","source_rev":2,"text":"让他把歌唱完吧。","status":"approved"}
-{"cue_id":"music_b46d00eb_c0029","source_rev":2,"text":"哎，真是个要命的妖精，专勾男人的魂","status":"approved"}
+{"cue_id":"music_b46d00eb_c0052","source_rev":1,"text":"哎，真是","status":"approved"}
+{"cue_id":"music_b46d00eb_c0029","source_rev":3,"text":"个要命的妖精，专勾男人的魂","status":"approved"}
 {"cue_id":"music_b46d00eb_c0030","source_rev":2,"text":"玛丽埃琳娜，玛丽埃琳娜，玛丽埃琳娜，","status":"approved"}
 {"cue_id":"music_b46d00eb_c0031","source_rev":2,"text":"玛丽埃琳娜，玛丽埃琳娜。","status":"approved"}
-{"cue_id":"music_b46d00eb_c0032","source_rev":2,"text":"哎！玛丽埃琳娜，那恰库恰要了我的命。","status":"approved"}
-{"cue_id":"music_b46d00eb_c0033","source_rev":2,"text":"哎！玛丽埃琳娜，那恰库恰要了我的命。","status":"approved"}
-{"cue_id":"music_b46d00eb_c0034","source_rev":2,"text":"哎！玛丽埃琳娜，那恰库恰要了我的命。","status":"approved"}
-{"cue_id":"music_b46d00eb_c0035","source_rev":2,"text":"哎！玛丽埃琳娜，那恰库恰要了我的命。","status":"approved"}
-{"cue_id":"music_b46d00eb_c0036","source_rev":2,"text":"玛丽埃琳娜，图库","status":"approved"}
-{"cue_id":"music_b46d00eb_c0037","source_rev":2,"text":"玛丽埃琳娜，库恰","status":"approved"}
-{"cue_id":"music_b46d00eb_c0038","source_rev":2,"text":"玛丽埃琳娜，图库","status":"approved"}
-{"cue_id":"music_b46d00eb_c0039","source_rev":2,"text":"玛丽埃琳娜，库恰","status":"approved"}
+{"cue_id":"music_b46d00eb_c0053","source_rev":1,"text":"哎！","status":"approved"}
+{"cue_id":"music_b46d00eb_c0032","source_rev":3,"text":"玛丽埃琳娜，那恰库恰要了我的命。","status":"approved"}
+{"cue_id":"music_b46d00eb_c0054","source_rev":1,"text":"哎！","status":"approved"}
+{"cue_id":"music_b46d00eb_c0033","source_rev":3,"text":"玛丽埃琳娜，那恰库恰要了我的命。","status":"approved"}
+{"cue_id":"music_b46d00eb_c0055","source_rev":1,"text":"哎！","status":"approved"}
+{"cue_id":"music_b46d00eb_c0034","source_rev":3,"text":"玛丽埃琳娜，那恰库恰要了我的命。","status":"approved"}
+{"cue_id":"music_b46d00eb_c0056","source_rev":1,"text":"哎！","status":"approved"}
+{"cue_id":"music_b46d00eb_c0035","source_rev":3,"text":"玛丽埃琳娜，那恰库恰要了我的命。","status":"approved"}
+{"cue_id":"music_b46d00eb_c0036","source_rev":3,"text":"玛丽埃琳娜，图库玛丽埃琳娜，库恰","status":"approved"}
+{"cue_id":"music_b46d00eb_c0038","source_rev":3,"text":"玛丽埃琳娜，图库玛丽埃琳娜，库恰","status":"approved"}
 {"cue_id":"music_b46d00eb_c0040","source_rev":2,"text":"快把担架抬来，我实在撑不住了。","status":"approved"}
 {"cue_id":"music_b46d00eb_c0041","source_rev":2,"text":"库库恰库恰，库库恰库恰。","status":"approved"}
 {"cue_id":"music_b46d00eb_c0042","source_rev":2,"text":"快把担架抬来，我实在撑不住了。","status":"approved"}
-{"cue_id":"music_b46d00eb_c0043","source_rev":2,"text":"库库恰库恰，库库恰库恰。嘿！","status":"approved"}
+{"cue_id":"music_b46d00eb_c0043","source_rev":3,"text":"库库恰库恰，库库恰库恰。","status":"approved"}
+{"cue_id":"music_b46d00eb_c0057","source_rev":1,"text":"嘿！","status":"approved"}
 {"cue_id":"music_b46d00eb_c0044","source_rev":2,"text":"哈——！","status":"approved"}
 {"cue_id":"music_d3e0c2a7_c0001","source_rev":1,"text":"当我回到家 宝贝","status":"approved"}
 {"cue_id":"music_d3e0c2a7_c0002","source_rev":1,"text":"将点燃你的热情","status":"approved"}
@@ -361,8 +394,7 @@
 {"cue_id":"music_d3e0c2a7_c0009","source_rev":1,"text":"不知没有你该怎么办 宝贝","status":"approved"}
 {"cue_id":"music_d3e0c2a7_c0010","source_rev":1,"text":"不知会身在何方","status":"approved"}
 {"cue_id":"music_d3e0c2a7_c0011","source_rev":1,"text":"你不仅是普通情人","status":"approved"}
-{"cue_id":"music_d3e0c2a7_c0012","source_rev":1,"text":"不 你是我全部意义","status":"approved"}
-{"cue_id":"music_d3e0c2a7_c0013","source_rev":1,"text":"每次与你相伴时 亲爱的","status":"approved"}
+{"cue_id":"music_d3e0c2a7_c0012","source_rev":2,"text":"不 你是我全部意义每次与你相伴时 亲爱的","status":"approved"}
 {"cue_id":"music_d3e0c2a7_c0014","source_rev":1,"text":"总觉美好不真实","status":"approved"}
 {"cue_id":"music_d3e0c2a7_c0015","source_rev":1,"text":"当你依偎在我臂弯","status":"approved"}
 {"cue_id":"music_d3e0c2a7_c0016","source_rev":1,"text":"做着你的那些动作","status":"approved"}
@@ -371,7 +403,8 @@
 {"cue_id":"music_d3e0c2a7_c0019","source_rev":1,"text":"无需任何言语表白","status":"approved"}
 {"cue_id":"music_d3e0c2a7_c0020","source_rev":1,"text":"让我用行动来证明","status":"approved"}
 {"cue_id":"music_d3e0c2a7_c0021","source_rev":1,"text":"我爱你 我需要你","status":"approved"}
-{"cue_id":"music_d3e0c2a7_c0022","source_rev":1,"text":"我要一遍遍亲吻你全身","status":"approved"}
+{"cue_id":"music_d3e0c2a7_c0022","source_rev":2,"text":"我要一遍遍亲吻","status":"approved"}
+{"cue_id":"music_d3e0c2a7_c0039","source_rev":1,"text":"你全身","status":"approved"}
 {"cue_id":"music_d3e0c2a7_c0023","source_rev":1,"text":"我要亲吻你全身","status":"approved"}
 {"cue_id":"music_d3e0c2a7_c0024","source_rev":1,"text":"直到夜幕低垂","status":"approved"}
 {"cue_id":"music_d3e0c2a7_c0025","source_rev":1,"text":"直到夜幕低垂","status":"approved"}
@@ -382,7 +415,8 @@
 {"cue_id":"music_d3e0c2a7_c0030","source_rev":1,"text":"向我展示 展示你所做的一切","status":"approved"}
 {"cue_id":"music_d3e0c2a7_c0031","source_rev":1,"text":"因为亲爱的 没人能做得像你一样","status":"approved"}
 {"cue_id":"music_d3e0c2a7_c0032","source_rev":1,"text":"我爱你 我需要你 亲爱的","status":"approved"}
-{"cue_id":"music_d3e0c2a7_c0033","source_rev":1,"text":"我要一遍遍亲吻你全身","status":"approved"}
+{"cue_id":"music_d3e0c2a7_c0033","source_rev":2,"text":"我要一遍遍亲吻","status":"approved"}
+{"cue_id":"music_d3e0c2a7_c0040","source_rev":1,"text":"你全身","status":"approved"}
 {"cue_id":"music_d3e0c2a7_c0034","source_rev":1,"text":"我要亲吻你全身","status":"approved"}
 {"cue_id":"music_d3e0c2a7_c0035","source_rev":1,"text":"直到夜幕低垂","status":"approved"}
 {"cue_id":"music_d3e0c2a7_c0036","source_rev":1,"text":"直到夜幕低垂","status":"approved"}
@@ -425,7 +459,7 @@
 {"cue_id":"music_e82cfcd7_c0035","source_rev":1,"text":"断骨散落在水泥地上","status":"approved"}
 {"cue_id":"music_e82cfcd7_c0036","source_rev":1,"text":"在我眼里你太弱","status":"approved"}
 {"cue_id":"music_e82cfcd7_c0037","source_rev":1,"text":"是时候收拾你这骚货了","status":"approved"}
-{"cue_id":"music_e82cfcd7_c0038","source_rev":1,"text":"我走进俱乐部","status":"approved"}
+{"cue_id":"music_e82cfcd7_c0081","source_rev":1,"text":"我走进俱乐部，甩着脏辫，挥拳开打，揍得他们头破血流","status":"approved"}
 {"cue_id":"music_e82cfcd7_c0039","source_rev":1,"text":"婊子 你不值一提 站到我面前试试 最好退后 不然赏你颗子弹","status":"approved"}
 {"cue_id":"music_e82cfcd7_c0040","source_rev":1,"text":"我花一角钱去犯罪，不留痕迹，不留线索","status":"approved"}
 {"cue_id":"music_e82cfcd7_c0041","source_rev":1,"text":"我们干掉他们因为我有把九毫米","status":"approved"}
@@ -492,8 +526,7 @@
 {"cue_id":"music_e8c37827_c0026","source_rev":1,"text":"而爱……会灼烧","status":"approved"}
 {"cue_id":"music_e8c37827_c0027","source_rev":1,"text":"亲热后就四处宣扬","status":"approved"}
 {"cue_id":"music_e8c37827_c0028","source_rev":1,"text":"有来有往","status":"approved"}
-{"cue_id":"music_e8c37827_c0029","source_rev":1,"text":"活着就会懂","status":"approved"}
-{"cue_id":"music_e8c37827_c0030","source_rev":1,"text":"烧","status":"approved"}
+{"cue_id":"music_e8c37827_c0029","source_rev":2,"text":"活着就会懂烧","status":"approved"}
 {"cue_id":"music_e8c37827_c0031","source_rev":1,"text":"夜的灼热","status":"approved"}
 {"cue_id":"music_e8c37827_c0032","source_rev":1,"text":"梦想家，蒸汽船，失败者","status":"approved"}
 {"cue_id":"music_e8c37827_c0049","source_rev":1,"text":"纯音乐","status":"approved"}

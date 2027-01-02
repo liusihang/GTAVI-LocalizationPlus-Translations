@@ -23,8 +23,10 @@
 {"cue_id":"music_312d3529_c0032","source_rev":1,"text":"[純音樂]","status":"approved"}
 {"cue_id":"music_312d3529_c0033","source_rev":1,"text":"哦，姑娘，你我都心知肚明","status":"approved"}
 {"cue_id":"music_312d3529_c0002","source_rev":1,"text":"嗯哼","status":"approved"}
-{"cue_id":"music_312d3529_c0003","source_rev":2,"text":"姑娘，你的愛對我做了什麼","status":"approved"}
-{"cue_id":"music_312d3529_c0004","source_rev":2,"text":"你就像掛在牆上的蒙娜麗莎，嗯哼","status":"approved"}
+{"cue_id":"music_312d3529_c0003","source_rev":3,"text":"姑娘，你的愛","status":"approved"}
+{"cue_id":"music_312d3529_c0046","source_rev":1,"text":"對我做了什麼","status":"approved"}
+{"cue_id":"music_312d3529_c0004","source_rev":3,"text":"你就像掛在牆上的蒙娜麗莎，","status":"approved"}
+{"cue_id":"music_312d3529_c0047","source_rev":1,"text":"嗯哼","status":"approved"}
 {"cue_id":"music_312d3529_c0005","source_rev":1,"text":"你是一道美麗的風景，百看不厭，嗯哼","status":"approved"}
 {"cue_id":"music_312d3529_c0006","source_rev":1,"text":"你給予我甜蜜愛意的方式","status":"approved"}
 {"cue_id":"music_312d3529_c0034","source_rev":1,"text":"無論何時何地","status":"approved"}
@@ -44,16 +46,21 @@
 {"cue_id":"music_312d3529_c0015","source_rev":1,"text":"和別的男孩出去，嗯哼","status":"approved"}
 {"cue_id":"music_312d3529_c0016","source_rev":1,"text":"但這裏是唯一一個","status":"approved"}
 {"cue_id":"music_312d3529_c0017","source_rev":1,"text":"擁有真正好姑娘的人","status":"approved"}
-{"cue_id":"music_312d3529_c0018","source_rev":2,"text":"甜蜜，姑娘，那就是我的軟肋","status":"approved"}
+{"cue_id":"music_312d3529_c0018","source_rev":3,"text":"甜蜜，姑娘，那","status":"approved"}
+{"cue_id":"music_312d3529_c0048","source_rev":1,"text":"就是我的軟肋","status":"approved"}
 {"cue_id":"music_312d3529_c0040","source_rev":1,"text":"你的甜蜜，哦，是我的軟肋","status":"approved"}
-{"cue_id":"music_312d3529_c0019","source_rev":1,"text":"姑娘，你的甜蜜是我的軟肋，哦耶","status":"approved"}
-{"cue_id":"music_312d3529_c0020","source_rev":2,"text":"你的甜蜜是我的軟肋，而我的軟肋就是你","status":"approved"}
+{"cue_id":"music_312d3529_c0019","source_rev":2,"text":"姑娘，你的甜蜜","status":"approved"}
+{"cue_id":"music_312d3529_c0049","source_rev":1,"text":"是我的軟肋，哦耶","status":"approved"}
+{"cue_id":"music_312d3529_c0020","source_rev":3,"text":"你的甜蜜是我的軟肋，","status":"approved"}
+{"cue_id":"music_312d3529_c0050","source_rev":1,"text":"而我的軟肋就是你","status":"approved"}
 {"cue_id":"music_312d3529_c0041","source_rev":1,"text":"純音樂","status":"approved"}
 {"cue_id":"music_312d3529_c0022","source_rev":1,"text":"你的甜蜜是我的軟肋","status":"approved"}
-{"cue_id":"music_312d3529_c0042","source_rev":1,"text":"甜蜜，親愛的，你的甜蜜是我的軟肋","status":"approved"}
+{"cue_id":"music_312d3529_c0042","source_rev":2,"text":"甜蜜，親愛的，你的甜蜜是","status":"approved"}
+{"cue_id":"music_312d3529_c0051","source_rev":1,"text":"我的軟肋","status":"approved"}
 {"cue_id":"music_312d3529_c0023","source_rev":1,"text":"親愛的，你的甜蜜是我的軟肋","status":"approved"}
 {"cue_id":"music_312d3529_c0024","source_rev":1,"text":"甜蜜是我的軟肋","status":"approved"}
-{"cue_id":"music_312d3529_c0025","source_rev":1,"text":"甜蜜，軟肋，耶，哦，哦，哦，哦，耶","status":"approved"}
+{"cue_id":"music_312d3529_c0025","source_rev":2,"text":"甜蜜，軟肋，耶，哦，","status":"approved"}
+{"cue_id":"music_312d3529_c0052","source_rev":1,"text":"哦，哦，哦，耶","status":"approved"}
 {"cue_id":"music_312d3529_c0026","source_rev":2,"text":"我的軟肋，你的甜蜜，耶","status":"approved"}
 {"cue_id":"music_312d3529_c0027","source_rev":1,"text":"甜蜜是我的軟肋","status":"approved"}
 {"cue_id":"music_312d3529_c0043","source_rev":1,"text":"甜蜜是我的軟肋","status":"approved"}
@@ -109,7 +116,7 @@
 {"cue_id":"music_4eaf720e_c0057","source_rev":1,"text":"又卷好了一支","status":"approved"}
 {"cue_id":"music_4eaf720e_c0058","source_rev":1,"text":"我已經動身了","status":"approved"}
 {"cue_id":"music_4eaf720e_c0059","source_rev":1,"text":"我誰也沒看見，哦","status":"approved"}
-{"cue_id":"music_4eaf720e_c0060","source_rev":1,"text":"你說什麼我他媽都不在乎","status":"approved"}
+{"cue_id":"music_4eaf720e_c0060","source_rev":2,"text":"你說什麼我他媽都不在乎","status":"approved"}
 {"cue_id":"music_4eaf720e_c0061","source_rev":1,"text":"我做得夠多了，我一直在街頭打拼","status":"approved"}
 {"cue_id":"music_4eaf720e_c0062","source_rev":1,"text":"我在舞池裏傾盡全力","status":"approved"}
 {"cue_id":"music_4eaf720e_c0063","source_rev":1,"text":"全天候不停歇，我向上帝發誓（哦！）","status":"approved"}
@@ -152,9 +159,9 @@
 {"cue_id":"music_8a54db51_c0018","source_rev":1,"text":"你如此打動我","status":"approved"}
 {"cue_id":"music_8a54db51_c0019","source_rev":1,"text":"用食物 是的","status":"approved"}
 {"cue_id":"music_8a54db51_c0020","source_rev":1,"text":"把我從這地獄裏救出來","status":"approved"}
-{"cue_id":"music_8a54db51_c0008","source_rev":1,"text":"今夜就敲響那聲鈴","status":"approved"}
+{"cue_id":"music_8a54db51_c0008","source_rev":2,"text":"今夜就敲響那聲鈴","status":"approved"}
 {"cue_id":"music_8a54db51_c0021","source_rev":1,"text":"把我從這地獄裏救出來","status":"approved"}
-{"cue_id":"music_8a54db51_c0009","source_rev":1,"text":"今夜就敲響那聲鈴","status":"approved"}
+{"cue_id":"music_8a54db51_c0009","source_rev":2,"text":"今夜就敲響那聲鈴","status":"approved"}
 {"cue_id":"music_8a54db51_c0022","source_rev":1,"text":"純音樂","status":"approved"}
 {"cue_id":"music_8a54db51_c0023","source_rev":1,"text":"你如此打動我","status":"approved"}
 {"cue_id":"music_8a54db51_c0024","source_rev":1,"text":"用食物 是的","status":"approved"}
@@ -216,8 +223,7 @@
 {"cue_id":"music_a81fa8b9_c0024","source_rev":1,"text":"你一意孤行","status":"approved"}
 {"cue_id":"music_a81fa8b9_c0025","source_rev":1,"text":"哦，你可能覺得我神志不清","status":"approved"}
 {"cue_id":"music_a81fa8b9_c0026","source_rev":1,"text":"我那樣數落你","status":"approved"}
-{"cue_id":"music_a81fa8b9_c0027","source_rev":1,"text":"但某時某地","status":"approved"}
-{"cue_id":"music_a81fa8b9_c0028","source_rev":1,"text":"當你渴望新奇","status":"approved"}
+{"cue_id":"music_a81fa8b9_c0027","source_rev":2,"text":"但某時某地當你渴望新奇","status":"approved"}
 {"cue_id":"music_a81fa8b9_c0029","source_rev":1,"text":"我會再回來的","status":"approved"}
 {"cue_id":"music_a81fa8b9_c0030","source_rev":1,"text":"我覺得你很狂野","status":"approved"}
 {"cue_id":"music_a81fa8b9_c0031","source_rev":1,"text":"而且風格如此獨特","status":"approved"}
@@ -229,35 +235,24 @@
 {"cue_id":"music_a81fa8b9_c0037","source_rev":1,"text":"但你是我的所求","status":"approved"}
 {"cue_id":"music_aa17e1b9_c0001","source_rev":1,"text":"在最私密的思緒裏，我總是想起你","status":"approved"}
 {"cue_id":"music_aa17e1b9_c0002","source_rev":1,"text":"我能想象你觸碰我的私處","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0003","source_rev":1,"text":"光是想起你，我就忍不住撫摸自己","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0004","source_rev":1,"text":"所以我才如此想要你","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0005","source_rev":1,"text":"只要一個有月光的夜晚，有你陪在我身邊","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0003","source_rev":2,"text":"光是想起你，我就忍不住撫摸","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0004","source_rev":2,"text":"自己所以我才如此想要你","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0005","source_rev":2,"text":"只要一個有月光的夜晚，","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0054","source_rev":1,"text":"有你陪在我身邊","status":"approved"}
 {"cue_id":"music_aa17e1b9_c0006","source_rev":1,"text":"整夜，一遍又一遍地做","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0007","source_rev":1,"text":"你知道我有多想要你，寶貝，寶貝，寶貝","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0008","source_rev":1,"text":"寶貝，寶貝，寶貝，寶貝","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0009","source_rev":1,"text":"哦 我變得如此興奮","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0010","source_rev":1,"text":"當我在你身旁時 寶貝","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0011","source_rev":1,"text":"我能夠到天空","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0012","source_rev":1,"text":"你讓我體溫升高","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0007","source_rev":2,"text":"你知道我有多想要你，寶貝，寶貝，寶貝寶貝，","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0008","source_rev":2,"text":"寶貝，寶貝，寶貝哦 我變得如此","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0055","source_rev":1,"text":"興奮當我在你身旁時 寶貝我能夠到天空你讓我體溫升高","status":"approved"}
 {"cue_id":"music_aa17e1b9_c0013","source_rev":1,"text":"你讓我興奮","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0014","source_rev":1,"text":"寶貝，寶貝，寶貝，寶貝","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0015","source_rev":1,"text":"忘不掉你","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0016","source_rev":1,"text":"我想我已對你着迷","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0017","source_rev":1,"text":"每次想到你","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0018","source_rev":1,"text":"都讓我想脫下衣服","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0019","source_rev":1,"text":"我想和你在一起","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0020","source_rev":1,"text":"不管我內心說了什麼","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0014","source_rev":2,"text":"寶貝，寶貝，寶貝，寶貝忘不掉你我想我已","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0017","source_rev":2,"text":"對你着迷每次想到你都讓我想脫下衣服","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0020","source_rev":2,"text":"我想和你在一起不管我內心說了什麼","status":"approved"}
 {"cue_id":"music_aa17e1b9_c0021","source_rev":1,"text":"我想要的一切都只是","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0022","source_rev":1,"text":"你知道我如此想要你","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0023","source_rev":1,"text":"寶貝，寶貝，寶貝，寶貝","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0024","source_rev":1,"text":"哦 我變得如此興奮","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0025","source_rev":1,"text":"當我在你身旁時 寶貝","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0026","source_rev":1,"text":"我能夠到天空","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0027","source_rev":1,"text":"你讓我體溫升高，哦 天哪","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0024","source_rev":2,"text":"你知道我如此想要你寶貝，寶貝，寶貝，寶貝哦 我變得如此興奮","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0027","source_rev":2,"text":"當我在你身旁時 寶貝我能夠到天空你讓我體溫升高，哦 天哪","status":"approved"}
 {"cue_id":"music_aa17e1b9_c0028","source_rev":1,"text":"你讓我興奮","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0029","source_rev":1,"text":"寶貝，寶貝，寶貝，寶貝","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0030","source_rev":1,"text":"我想感受你的心與靈魂融入我身體","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0031","source_rev":1,"text":"我們做個交易，你來卷，我來舔","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0029","source_rev":2,"text":"寶貝，寶貝，寶貝，寶貝我想感受你的心與靈魂","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0031","source_rev":2,"text":"融入我身體我們做個交易，你來卷，我來舔","status":"approved"}
 {"cue_id":"music_aa17e1b9_c0032","source_rev":1,"text":"我們可以飛到出神之境","status":"approved"}
 {"cue_id":"music_aa17e1b9_c0033","source_rev":1,"text":"點燃我的熱情","status":"approved"}
 {"cue_id":"music_aa17e1b9_c0034","source_rev":1,"text":"吹旺我的火焰","status":"approved"}
@@ -270,16 +265,13 @@
 {"cue_id":"music_aa17e1b9_c0050","source_rev":1,"text":"再來一遍","status":"approved"}
 {"cue_id":"music_aa17e1b9_c0051","source_rev":1,"text":"[純音樂]","status":"approved"}
 {"cue_id":"music_aa17e1b9_c0052","source_rev":1,"text":"哦 寶貝 我太想要你了","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0053","source_rev":1,"text":"寶貝，寶貝，寶貝，寶貝","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0036","source_rev":1,"text":"寶貝，寶貝，寶貝，寶貝","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0037","source_rev":1,"text":"哦 我變得如此興奮","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0038","source_rev":1,"text":"當我在你身旁時 寶貝","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0039","source_rev":1,"text":"我能夠到天空","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0040","source_rev":1,"text":"你讓我體溫升高，哦 天哪","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0041","source_rev":1,"text":"你讓我興奮","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0042","source_rev":1,"text":"寶貝，寶貝，寶貝，寶貝","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0043","source_rev":1,"text":"哦 我變得如此興奮","status":"approved"}
-{"cue_id":"music_aa17e1b9_c0044","source_rev":1,"text":"當我在你身旁時 寶貝","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0053","source_rev":2,"text":"寶貝，寶貝，","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0036","source_rev":2,"text":"寶貝，寶貝寶貝，寶貝，寶貝，寶貝","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0037","source_rev":1,"text":"哦 我變得如此","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0040","source_rev":2,"text":"興奮當我在你身旁時 寶貝我能夠到天空你讓我體溫升高，","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0041","source_rev":2,"text":"哦 天哪你讓我興奮","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0042","source_rev":2,"text":"寶貝，寶貝，寶貝，寶貝哦 我變得如此","status":"approved"}
+{"cue_id":"music_aa17e1b9_c0044","source_rev":2,"text":"興奮當我在你身旁時 寶貝","status":"approved"}
 {"cue_id":"music_bb5b51d7_c0001","source_rev":2,"text":"灼熱陽光照耀着翹臀","status":"approved"}
 {"cue_id":"music_bb5b51d7_c0002","source_rev":2,"text":"總覺得這種感覺好久沒有了","status":"approved"}
 {"cue_id":"music_bb5b51d7_c0003","source_rev":2,"text":"讓大家跳起來 我隨時都認真","status":"approved"}
@@ -395,16 +387,18 @@
 {"cue_id":"music_d57df41e_c0001","source_rev":1,"text":"好吧，她歸你了。","status":"approved"}
 {"cue_id":"music_d57df41e_c0002","source_rev":1,"text":"我不要她了。","status":"approved"}
 {"cue_id":"music_d57df41e_c0003","source_rev":1,"text":"反正她也沒愛過我。","status":"approved"}
-{"cue_id":"music_d57df41e_c0004","source_rev":1,"text":"她只想找個人玩玩","status":"approved"}
-{"cue_id":"music_d57df41e_c0005","source_rev":1,"text":"罷了。可我只想要一份愛——","status":"approved"}
-{"cue_id":"music_d57df41e_c0006","source_rev":1,"text":"一份長久的愛。","status":"approved"}
-{"cue_id":"music_d57df41e_c0007","source_rev":1,"text":"這就讓你受不了了，喬？聽我說。","status":"approved"}
-{"cue_id":"music_d57df41e_c0008","source_rev":1,"text":"跟我說說看。好吧。","status":"approved"}
-{"cue_id":"music_d57df41e_c0009","source_rev":1,"text":"要是你找錯了——","status":"approved"}
-{"cue_id":"music_d57df41e_c0010","source_rev":1,"text":"女人——這可太容易了。","status":"approved"}
+{"cue_id":"music_d57df41e_c0004","source_rev":2,"text":"她只想找個人玩玩罷了。","status":"approved"}
+{"cue_id":"music_d57df41e_c0005","source_rev":2,"text":"可我只想要一份愛——一份長久的愛。","status":"approved"}
+{"cue_id":"music_d57df41e_c0007","source_rev":2,"text":"這就讓你受不了了，喬？","status":"approved"}
+{"cue_id":"music_d57df41e_c0051","source_rev":1,"text":"聽我說。","status":"approved"}
+{"cue_id":"music_d57df41e_c0008","source_rev":2,"text":"跟我說說看。","status":"approved"}
+{"cue_id":"music_d57df41e_c0052","source_rev":1,"text":"好吧。","status":"approved"}
+{"cue_id":"music_d57df41e_c0009","source_rev":2,"text":"要是你找錯了——女人——這","status":"approved"}
+{"cue_id":"music_d57df41e_c0010","source_rev":2,"text":"可太容易了。","status":"approved"}
 {"cue_id":"music_d57df41e_c0011","source_rev":1,"text":"那你就只剩一件事——","status":"approved"}
 {"cue_id":"music_d57df41e_c0012","source_rev":1,"text":"能做了。","status":"approved"}
-{"cue_id":"music_d57df41e_c0013","source_rev":1,"text":"就一件事。挖個坑吧，喬。","status":"approved"}
+{"cue_id":"music_d57df41e_c0013","source_rev":2,"text":"就一件事。","status":"approved"}
+{"cue_id":"music_d57df41e_c0053","source_rev":1,"text":"挖個坑吧，喬。","status":"approved"}
 {"cue_id":"music_d57df41e_c0014","source_rev":1,"text":"然後直接跳進去。","status":"approved"}
 {"cue_id":"music_d57df41e_c0015","source_rev":1,"text":"把土扒過來，哦，把自己埋起來。","status":"approved"}
 {"cue_id":"music_d57df41e_c0016","source_rev":1,"text":"好吧，她歸你了。","status":"approved"}
@@ -419,26 +413,30 @@
 {"cue_id":"music_d57df41e_c0025","source_rev":1,"text":"跟我最好的朋友。","status":"approved"}
 {"cue_id":"music_d57df41e_c0026","source_rev":1,"text":"晚上纔回家。","status":"approved"}
 {"cue_id":"music_d57df41e_c0027","source_rev":1,"text":"也許就待一個小時。","status":"approved"}
-{"cue_id":"music_d57df41e_c0028","source_rev":1,"text":"我也遇上過這種。天一亮，約翰，她就——","status":"approved"}
-{"cue_id":"music_d57df41e_c0029","source_rev":1,"text":"又不見了。","status":"approved"}
+{"cue_id":"music_d57df41e_c0028","source_rev":2,"text":"我也遇上過這種。","status":"approved"}
+{"cue_id":"music_d57df41e_c0054","source_rev":1,"text":"天一亮，約翰，她就——又不見了。","status":"approved"}
 {"cue_id":"music_d57df41e_c0030","source_rev":1,"text":"我還有一件事要告訴你。","status":"approved"}
-{"cue_id":"music_d57df41e_c0031","source_rev":1,"text":"什麼事，老弟？是這樣的。","status":"approved"}
+{"cue_id":"music_d57df41e_c0031","source_rev":2,"text":"什麼事，老弟？","status":"approved"}
+{"cue_id":"music_d57df41e_c0055","source_rev":1,"text":"是這樣的。","status":"approved"}
 {"cue_id":"music_d57df41e_c0032","source_rev":1,"text":"沒有愛的生活。","status":"approved"}
-{"cue_id":"music_d57df41e_c0033","source_rev":1,"text":"難免孤獨，連身體都空落落的。","status":"approved"}
+{"cue_id":"music_d57df41e_c0033","source_rev":2,"text":"難免孤獨，連身體","status":"approved"}
+{"cue_id":"music_d57df41e_c0056","source_rev":1,"text":"都空落落的。","status":"approved"}
 {"cue_id":"music_d57df41e_c0034","source_rev":1,"text":"老天，懺悔。","status":"approved"}
-{"cue_id":"music_d57df41e_c0035","source_rev":1,"text":"對靈魂好嗎？我們該試試。","status":"approved"}
+{"cue_id":"music_d57df41e_c0035","source_rev":2,"text":"對靈魂好嗎？","status":"approved"}
+{"cue_id":"music_d57df41e_c0057","source_rev":1,"text":"我們該試試。","status":"approved"}
 {"cue_id":"music_d57df41e_c0036","source_rev":1,"text":"我寧願擁有愛。","status":"approved"}
 {"cue_id":"music_d57df41e_c0037","source_rev":1,"text":"一份能讓我依靠的愛。","status":"approved"}
-{"cue_id":"music_d57df41e_c0038","source_rev":1,"text":"對，像油脂一樣。總比擁有這世界強，是吧？","status":"approved"}
+{"cue_id":"music_d57df41e_c0058","source_rev":1,"text":"對，像油脂一樣。","status":"approved"}
+{"cue_id":"music_d57df41e_c0038","source_rev":2,"text":"總比擁有這世界強，是吧？","status":"approved"}
 {"cue_id":"music_d57df41e_c0039","source_rev":1,"text":"嘿，還有它所有的金子。","status":"approved"}
 {"cue_id":"music_d57df41e_c0040","source_rev":1,"text":"現在告訴他們。","status":"approved"}
 {"cue_id":"music_d57df41e_c0041","source_rev":1,"text":"好吧，她歸你了。","status":"approved"}
 {"cue_id":"music_d57df41e_c0042","source_rev":1,"text":"不，我不要她了。","status":"approved"}
 {"cue_id":"music_d57df41e_c0043","source_rev":1,"text":"她沒愛過我，反正沒有。","status":"approved"}
 {"cue_id":"music_d57df41e_c0044","source_rev":1,"text":"她只想，只想找個人玩玩。","status":"approved"}
-{"cue_id":"music_d57df41e_c0045","source_rev":1,"text":"可我想要的，喬，","status":"approved"}
-{"cue_id":"music_d57df41e_c0046","source_rev":1,"text":"只是一份長久的愛。","status":"approved"}
-{"cue_id":"music_d57df41e_c0047","source_rev":1,"text":"聽見沒？對，她歸你了。","status":"approved"}
+{"cue_id":"music_d57df41e_c0045","source_rev":2,"text":"可我想要的，喬，只是一份長久的愛。","status":"approved"}
+{"cue_id":"music_d57df41e_c0047","source_rev":2,"text":"聽見沒？","status":"approved"}
+{"cue_id":"music_d57df41e_c0059","source_rev":1,"text":"對，她歸你了。","status":"approved"}
 {"cue_id":"music_d57df41e_c0048","source_rev":1,"text":"不，我不要她了。","status":"approved"}
 {"cue_id":"music_d57df41e_c0049","source_rev":1,"text":"她沒愛過我，反正沒有。","status":"approved"}
 {"cue_id":"music_d57df41e_c0050","source_rev":1,"text":"她只想。","status":"approved"}
